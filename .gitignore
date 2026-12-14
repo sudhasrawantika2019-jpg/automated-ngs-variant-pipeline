@@ -232,3 +232,6 @@ data/reference/
 *.bam
 *.bai
 *.cram
+
+# macOS system files
+.DS_Store

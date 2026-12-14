@@ -54,3 +54,23 @@ https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000146045.2/
 Reference genome and annotation files acquired.
 Reference preparation and sequencing data
 acquisition are the next steps.
+
+## Milestone 3: Reference Genome Preparation
+
+### Date
+14 December 2026
+
+### Implementation
+Executed scripts/01_prepare_reference.sh successfully.
+
+### Results
+- Prepared reference genome in FASTA format (12 MB).
+- Prepared genome annotation in GFF format (12 MB).
+- Standardized filenames for downstream analysis.
+- Used Bash scripting and strict error handling.
+
+### Current Status
+Reference preparation completed successfully.
+
+### Next Step
+Acquire public whole-genome sequencing reads.
