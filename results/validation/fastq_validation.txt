@@ -1,0 +1,9 @@
+Dataset: DRR977229
+
+FASTQ compression integrity verified
+
+Total FASTQ lines: 35851056
+Total reads: 8962764
+Expected read pairs: 4481382
+
+Read count matches reported SRA metadata.
