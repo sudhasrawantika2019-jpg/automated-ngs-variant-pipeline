@@ -30,3 +30,16 @@ for the same accession before variant calling.
 
 ## Reference
 https://www.ncbi.nlm.nih.gov/sra/docs/sra-data-formats/
+
+## Normalized Paired-End Read Validation
+
+- Total read pairs: 4,481,382
+- Mismatched headers: 0
+- Invalid records detected: 0
+- Validation status: PASSED
+
+Preliminary inspection confirmed variable
+Phred quality scores in both R1 and R2.
+
+Normalized reads will be used for downstream
+quality assessment and variant analysis.

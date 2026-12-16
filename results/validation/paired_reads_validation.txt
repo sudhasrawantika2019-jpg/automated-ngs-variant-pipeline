@@ -1,0 +1,5 @@
+Validating paired-end FASTQ files
+Total read pairs: 4481382
+Mismatched headers: 0
+Invalid records: 0
+Paired-end validation: PASSED
