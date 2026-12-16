@@ -43,3 +43,47 @@ Phred quality scores in both R1 and R2.
 
 Normalized reads will be used for downstream
 quality assessment and variant analysis.
+
+## Normalized Paired-End FastQC Assessment
+
+Dataset: DRR977229
+Tool: FastQC v0.13.0
+
+### Summary
+
+| Metric | R1 | R2 |
+|---|---|---|
+| Total reads | 4,481,382 | 4,481,382 |
+| Read length | 150 bp | 150 bp |
+| Passed modules | 10 | 9 |
+| Warning modules | 0 | 1 |
+| Failed modules | 1 | 1 |
+
+Both files passed per-base sequence quality,
+per-sequence quality, duplication and adapter
+content assessments.
+
+### Observed Quality Abnormalities
+
+- Both R1 and R2 failed per-tile sequence quality.
+- R1 tiles 2354 and 2355 exhibited quality
+  deviations of approximately -36.81 Phred points
+  at base position 9.
+- Tile 2398 showed substantial quality deterioration
+  toward the read ends in both R1 and R2.
+- R2 contained an overrepresented poly-G sequence
+  reported 4,688 times, approximately 0.105% of reads.
+- FastQC reported no matching contaminant source.
+
+### Preprocessing Decision
+
+Normalized paired-end reads will provisionally
+be retained without blanket trimming.
+
+Alignment quality, mapping rates and coverage
+will be evaluated before deciding whether targeted
+filtering or trimming is necessary.
+
+The cause and read-level prevalence of the
+tile-quality abnormalities remain unconfirmed.
+
