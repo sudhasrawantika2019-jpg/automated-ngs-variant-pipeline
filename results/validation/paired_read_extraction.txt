@@ -1,0 +1,18 @@
+Dataset: DRR977229
+Input format: SRA Normalized
+Tool: fasterq-dump 3.4.1
+Extraction mode: --split-files
+
+Spots read: 4481382
+Reads read: 8962764
+Reads written: 8962764
+
+Output files:
+DRR977229_normalized_1.fastq (1.9 GB)
+DRR977229_normalized_2.fastq (1.9 GB)
+
+Extraction completed successfully.
+Total read count matches SRA metadata.
+
+Individual mate counts, pairing integrity
+and quality-score variation require verification.
