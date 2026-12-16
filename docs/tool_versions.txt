@@ -3,3 +3,7 @@ bedtools 2.31.1
 bwa 0.7.19
 fastqc 0.13.0
 samtools 1.25
+
+SRA Toolkit: 3.4.1
+fasterq-dump: 3.4.1
+vdb-validate: 3.4.1
