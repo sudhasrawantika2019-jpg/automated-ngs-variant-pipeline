@@ -163,3 +163,25 @@ Further aggressive trimming is not currently planned.
 Alignment statistics and coverage will be evaluated
 before deciding whether additional filtering is needed.
 
+
+## Consolidated MultiQC Report
+
+Tool: MultiQC v1.35
+
+Successfully aggregated:
+- Two normalized pre-trimming FastQC reports.
+- Two post-trimming FastQC reports.
+- One Trimmomatic execution log.
+
+Report:
+results/qc/multiqc/multiqc_report.html
+
+The consolidated report enables comparison of
+sequencing quality before and after preprocessing.
+
+The original combined FASTQ report with uniform
+Q30 scores was excluded from this comparison.
+
+Persistent per-tile quality failures remain
+a documented limitation of the sequencing dataset.
+
