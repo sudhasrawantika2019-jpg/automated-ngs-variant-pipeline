@@ -1,0 +1,9 @@
+[bwa_index] Pack FASTA... 0.07 sec
+[bwa_index] Construct BWT for the packed sequence...
+[bwa_index] 1.84 seconds elapse.
+[bwa_index] Update BWT... 0.03 sec
+[bwa_index] Pack forward-only FASTA... 0.03 sec
+[bwa_index] Construct SA from BWT and Occ... 0.45 sec
+[main] Version: 0.7.19-r1273
+[main] CMD: bwa index data/reference/yeast_reference.fasta
+[main] Real time: 2.442 sec; CPU: 2.424 sec
