@@ -9,3 +9,5 @@ fasterq-dump: 3.4.1
 vdb-validate: 3.4.1
 Trimmomatic: 0.42
 MultiQC: 1.35
+
+SnpEff 5.4c (2026-02-23)
