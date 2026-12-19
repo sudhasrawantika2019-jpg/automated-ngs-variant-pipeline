@@ -1,0 +1,7 @@
+Total variants: 1289
+QUAL >= 30: 843
+QUAL >= 50: 652
+QUAL >= 100: 382
+DP >= 10: 1250
+DP >= 20: 1171
+QUAL >= 30 and DP >= 10: 820

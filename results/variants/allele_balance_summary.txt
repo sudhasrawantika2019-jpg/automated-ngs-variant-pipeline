@@ -1,0 +1,6 @@
+Biallelic heterozygous records assessed: 1031
+Mean alternative allele fraction: 0.2287
+AF below 0.20: 576
+AF 0.20 to below 0.30: 307
+AF 0.30 to 0.70: 131
+AF above 0.70: 17
