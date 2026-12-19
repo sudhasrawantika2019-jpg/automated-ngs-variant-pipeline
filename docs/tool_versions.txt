@@ -8,3 +8,4 @@ SRA Toolkit: 3.4.1
 fasterq-dump: 3.4.1
 vdb-validate: 3.4.1
 Trimmomatic: 0.42
+MultiQC: 1.35
