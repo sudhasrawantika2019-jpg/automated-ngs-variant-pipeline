@@ -11,3 +11,8 @@ Trimmomatic: 0.42
 MultiQC: 1.35
 
 SnpEff 5.4c (2026-02-23)
+
+Python 3.15.3
+Pandas 3.1.2
+NumPy 2.5.5
+Matplotlib 3.11.2
