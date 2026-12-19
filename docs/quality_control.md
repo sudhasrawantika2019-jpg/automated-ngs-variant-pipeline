@@ -134,3 +134,32 @@ Post-trimming FastQC will assess whether
 the preprocessing improved sequence quality
 and reduced the observed abnormalities.
 
+
+## Post-Trimming Quality Assessment
+
+Tool: FastQC v0.13.0
+
+| Module | R1 before | R1 after | R2 before | R2 after |
+|---|---|---|---|---|
+| Per-base quality | PASS | PASS | PASS | PASS |
+| Per-tile quality | FAIL | FAIL | FAIL | FAIL |
+| Length distribution | PASS | WARN | PASS | WARN |
+| Overrepresented sequences | PASS | PASS | WARN | PASS |
+| Adapter content | PASS | PASS | PASS | PASS |
+
+### Interpretation
+
+The R2 overrepresented sequence warning was
+resolved following quality trimming.
+
+Variable read lengths are expected after trimming.
+
+Per-tile quality failures persist in both mates
+and remain a documented sequencing limitation.
+
+Trimming retained 95.34% of complete read pairs.
+Further aggressive trimming is not currently planned.
+
+Alignment statistics and coverage will be evaluated
+before deciding whether additional filtering is needed.
+
