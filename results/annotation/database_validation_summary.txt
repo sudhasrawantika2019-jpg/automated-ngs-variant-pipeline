@@ -1,0 +1,10 @@
+# Transcripts                : 6496
+# Protein coding transcripts : 6338
+#              Length errors :    226 ( 3.57% )
+#  STOP codons in CDS errors :    140 ( 2.21% )
+#         START codon errors :    298 ( 4.70% )
+#        STOP codon warnings :    121 ( 1.91% )
+#               Total Errors :    349 ( 5.51% )
+#		'NC_001224.1'	85779	Yeast_Mitochondrial
+	CDS check:	yeast_R64_RefSeq	OK: 5974	Warnings: 0	Not found: 475	Errors: 47	Error percentage: 0.7806012290317222%
+	Protein check:	yeast_R64_RefSeq	OK: 5974	Not found: 317	Errors: 47	Error percentage: 0.7806012290317222%

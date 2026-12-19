@@ -1,0 +1,524 @@
+00:00:00 SnpEff version SnpEff 5.4c (build 2026-02-23 07:25), by Pablo Cingolani
+00:00:00 Command: 'build'
+00:00:00 Building database for 'yeast_R64_RefSeq'
+00:00:00 Reading configuration file '/Users/sudhasrawantika/tools/snpEff/snpEff.config'. Genome: 'yeast_R64_RefSeq'
+00:00:00 Looking for config file: '/Users/sudhasrawantika/tools/snpEff/snpEff.config'
+00:00:00 Reading config file: /Users/sudhasrawantika/tools/snpEff/snpEff.config
+00:00:00 Codon table 'Yeast_Mitochondrial' assigned to chromosome 'NC_001224.1'
+00:00:00 done
+00:00:00 Reading GFF3 data file  : '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff'
+00:00:00 Reading file '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff'
+.......WARNING_TRANSCRIPT_NOT_FOUND: Cannot find transcript 'NR_172474.1'. Created transcript 'NR_172474.1' and gene 'GENE_exon-NR_172474.1-1' for NC_001134.8	RefSeq	EXON	276804	280644	+
+	dbxref : GeneID:65052914,SGD:S000303802,GenBank:NR_172474.1
+	gbkey : ncRNA
+	id : exon-NR_172474.1-1
+	locus_tag : YNCB0008W
+	note : lncRNA antisense to GAL10 and overlapping GAL1 mRNAs%3B GAL10-ncRNA transcription recruits Set2p methyltransferase and histone deacetylation activities in cis%2C leading to stable changes in chromatin structure%3B acts to enhance glucose repression of GAL1-10 induction at low environmental sugar concentrations%3B expression driven by Reb1p%3B does not appear to control GAL1 induction
+	orig_transcript_id : gnl|ASM:GCA_000146045|mrna.YNCB0008W-RA
+	parent : NR_172474.1
+	product : uncharacterized ncRNA
+	source : RefSeq
+	transcript_id : NR_172474.1
+	type : exon
+. File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 1055	'NC_001134.8	RefSeq	exon	276805	280645	.	+	.	ID=exon-NR_172474.1-1;Parent=NR_172474.1;Dbxref=GeneID:65052914,SGD:S000303802,GenBank:NR_172474.1;Note=lncRNA antisense to GAL10 and overlapping GAL1 mRNAs%3B GAL10-ncRNA transcription recruits Set2p methyltransferase and histone deacetylation activities in cis%2C leading to stable changes in chromatin structure%3B acts to enhance glucose repression of GAL1-10 induction at low environmental sugar concentrations%3B expression driven by Reb1p%3B does not appear to control GAL1 induction;gbkey=ncRNA;locus_tag=YNCB0008W;orig_transcript_id=gnl|ASM:GCA_000146045|mrna.YNCB0008W-RA;product=uncharacterized ncRNA;transcript_id=NR_172474.1'
+WARNING_TRANSCRIPT_NOT_FOUND: Cannot find transcript 'NR_132153.1'. Created transcript 'NR_132153.1' and gene 'GENE_exon-NR_132153.1-1' for NC_001134.8	RefSeq	EXON	307586	308886	+
+	dbxref : GeneID:9164870,SGD:S000006657,GenBank:NR_132153.1
+	experiment : EXISTENCE:direct assay:GO:0000333 telomerase catalytic core complex [PMID:15813705],EXISTENCE:direct assay:GO:0003720 telomerase activity [PMID:15813705],EXISTENCE:direct assay:GO:0005634 nucleus [PMID:12101098],EXISTENCE:direct assay:GO:0005697 telomerase holoenzyme complex [PMID:10898986],EXISTENCE:direct assay:GO:0005737 cytoplasm [PMID:12101098],EXISTENCE:direct assay:GO:0007004 telomere maintenance via telomerase [PMID:15813705],EXISTENCE:mutant phenotype:GO:0000722 telomere maintenance via recombination [PMID:23390378|PMID:25822194],EXISTENCE:mutant phenotype:GO:0007004 telomere maintenance via telomerase [PMID:15813705]
+	gbkey : ncRNA
+	gene : TLC1
+	id : exon-NR_132153.1-1
+	locus_tag : YNCB0010W
+	note : RNA template component of telomerase%3B flexible scaffold that tethers telomerase holoenzyme protein subunits to the complex%3B contains template sequence that Est2p uses to add irregular repeats of TG(1-3) residues onto a DNA end%3B promoter regulated by the cell cycle dependent transcriptional activators Swi4p/Swi6p and Mbp1p/Swi6p
+	orig_transcript_id : gnl|ASM:GCA_000146045|mrna.YNCB0010W-RA
+	parent : NR_132153.1
+	product : TLC1
+	source : RefSeq
+	transcript_id : NR_132153.1
+	type : exon
+. File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 1125	'NC_001134.8	RefSeq	exon	307587	308887	.	+	.	ID=exon-NR_132153.1-1;Parent=NR_132153.1;Dbxref=GeneID:9164870,SGD:S000006657,GenBank:NR_132153.1;Note=RNA template component of telomerase%3B flexible scaffold that tethers telomerase holoenzyme protein subunits to the complex%3B contains template sequence that Est2p uses to add irregular repeats of TG(1-3) residues onto a DNA end%3B promoter regulated by the cell cycle dependent transcriptional activators Swi4p/Swi6p and Mbp1p/Swi6p;experiment=EXISTENCE:direct assay:GO:0000333 telomerase catalytic core complex [PMID:15813705],EXISTENCE:direct assay:GO:0003720 telomerase activity [PMID:15813705],EXISTENCE:direct assay:GO:0005634 nucleus [PMID:12101098],EXISTENCE:direct assay:GO:0005697 telomerase holoenzyme complex [PMID:10898986],EXISTENCE:direct assay:GO:0005737 cytoplasm [PMID:12101098],EXISTENCE:direct assay:GO:0007004 telomere maintenance via telomerase [PMID:15813705],EXISTENCE:mutant phenotype:GO:0000722 telomere maintenance via recombination [PMID:23390378|PMID:25822194],EXISTENCE:mutant phenotype:GO:0007004 telomere maintenance via telomerase [PMID:15813705];gbkey=ncRNA;gene=TLC1;locus_tag=YNCB0010W;orig_transcript_id=gnl|ASM:GCA_000146045|mrna.YNCB0010W-RA;product=TLC1;transcript_id=NR_132153.1'
+..WARNING_TRANSCRIPT_NOT_FOUND: Cannot find transcript 'NR_172475.1'. Created transcript 'NR_172475.1' and gene 'GENE_exon-NR_172475.1-1' for NC_001134.8	RefSeq	EXON	376609	378632	+
+	dbxref : GeneID:65052915,SGD:S000303803,GenBank:NR_172475.1
+	gbkey : ncRNA
+	gene : TBRT
+	id : exon-NR_172475.1-1
+	locus_tag : YNCB0014W
+	note : Antisense lncRNA XUT_2F-154 (TBRT)%3B transcription mediates repression of BAP2 and TAT1
+	orig_transcript_id : gnl|ASM:GCA_000146045|mrna.YNCB0014W-RA
+	parent : NR_172475.1
+	product : TBRT
+	source : RefSeq
+	transcript_id : NR_172475.1
+	type : exon
+. File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 1281	'NC_001134.8	RefSeq	exon	376610	378633	.	+	.	ID=exon-NR_172475.1-1;Parent=NR_172475.1;Dbxref=GeneID:65052915,SGD:S000303803,GenBank:NR_172475.1;Note=Antisense lncRNA XUT_2F-154 (TBRT)%3B transcription mediates repression of BAP2 and TAT1;gbkey=ncRNA;gene=TBRT;locus_tag=YNCB0014W;orig_transcript_id=gnl|ASM:GCA_000146045|mrna.YNCB0014W-RA;product=TBRT;transcript_id=NR_172475.1'
+.......WARNING_GENE_NOT_FOUND: Gene 'null' (NC_001133.9:218140-219145) does not include 'gene-YCL075W' (NC_001135.5:2126-2566). Created new gene 'null.2' (NC_001135.5:2126-2566). File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 2288	'NC_001135.5	RefSeq	pseudogene	2126	2566	.	+	.	ID=gene-YCL075W;Dbxref=GeneID:850287,SGD:S000000580;Name=YCL075W;Note=Pseudogene: encodes fragment of Ty Pol protein;experiment=EXISTENCE:direct assay:GO:0000943 retrotransposon nucleocapsid [PMID:9582191],EXISTENCE:direct assay:GO:0003723 RNA binding [PMID:9582191],EXISTENCE:direct assay:GO:0003887 DNA-directed DNA polymerase activity [PMID:9582191],EXISTENCE:direct assay:GO:0003964 RNA-directed DNA polymerase activity [PMID:9582191],EXISTENCE:direct assay:GO:0004540 RNA nuclease activity [PMID:9582191],EXISTENCE:direct assay:GO:0008233 peptidase activity [PMID:9582191],EXISTENCE:direct assay:GO:0032197 retrotransposition [PMID:9582191];gbkey=Gene;gene_biotype=pseudogene;locus_tag=YCL075W;pseudo=true'
+WARNING_GENE_NOT_FOUND: Gene 'null' (NC_001133.9:218140-219145) does not include 'gene-YCL074W' (NC_001135.5:2824-3750). Created new gene 'null.3' (NC_001135.5:2824-3750). File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 2291	'NC_001135.5	RefSeq	pseudogene	2824	3750	.	+	.	ID=gene-YCL074W;Dbxref=GeneID:850288,SGD:S000000579;Name=YCL074W;Note=Pseudogene: encodes fragment of Ty Pol protein;gbkey=Gene;gene_biotype=pseudogene;locus_tag=YCL074W;pseudo=true'
+................................WARNING_TRANSCRIPT_NOT_FOUND: Cannot find transcript 'NR_132166.1'. Created transcript 'NR_132166.1' and gene 'GENE_exon-NR_132166.1-1' for NC_001137.3	RefSeq	EXON	117666	118034	-
+	dbxref : GeneID:9164884,SGD:S000006490,GenBank:NR_132166.1
+	experiment : EXISTENCE:direct assay:GO:0004526 ribonuclease P activity [PMID:9620854|PMID:19095620],EXISTENCE:direct assay:GO:0005655 nucleolar ribonuclease P complex [PMID:19095620|PMID:9620854],EXISTENCE:direct assay:GO:0008033 tRNA processing [PMID:9620854],EXISTENCE:direct assay:GO:0034965 intronic box C/D snoRNA processing [PMID:18713869],EXISTENCE:mutant phenotype:GO:0004526 ribonuclease P activity [PMID:1990278],EXISTENCE:mutant phenotype:GO:0008033 tRNA processing [PMID:1990278],EXISTENCE:mutant phenotype:GO:0034965 intronic box C/D snoRNA processing [PMID:18713869]
+	gbkey : ncRNA
+	gene : RPR1
+	id : exon-NR_132166.1-1
+	locus_tag : YNCE0007C
+	note : RNA component of nuclear RNase P%3B nuclear RNase P cleaves tRNA precursors to generate mature 5' ends and facilitates turnover of nuclear RNAs%3B may be responsible for recognition of substrate tRNAs
+	orig_transcript_id : gnl|ASM:GCA_000146045|mrna.YNCE0007C-RA
+	parent : NR_132166.1
+	product : RPR1
+	source : RefSeq
+	transcript_id : NR_132166.1
+	type : exon
+. File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 6690	'NC_001137.3	RefSeq	exon	117667	118035	.	-	.	ID=exon-NR_132166.1-1;Parent=NR_132166.1;Dbxref=GeneID:9164884,SGD:S000006490,GenBank:NR_132166.1;Note=RNA component of nuclear RNase P%3B nuclear RNase P cleaves tRNA precursors to generate mature 5' ends and facilitates turnover of nuclear RNAs%3B may be responsible for recognition of substrate tRNAs;experiment=EXISTENCE:direct assay:GO:0004526 ribonuclease P activity [PMID:9620854|PMID:19095620],EXISTENCE:direct assay:GO:0005655 nucleolar ribonuclease P complex [PMID:19095620|PMID:9620854],EXISTENCE:direct assay:GO:0008033 tRNA processing [PMID:9620854],EXISTENCE:direct assay:GO:0034965 intronic box C/D snoRNA processing [PMID:18713869],EXISTENCE:mutant phenotype:GO:0004526 ribonuclease P activity [PMID:1990278],EXISTENCE:mutant phenotype:GO:0008033 tRNA processing [PMID:1990278],EXISTENCE:mutant phenotype:GO:0034965 intronic box C/D snoRNA processing [PMID:18713869];gbkey=ncRNA;gene=RPR1;locus_tag=YNCE0007C;orig_transcript_id=gnl|ASM:GCA_000146045|mrna.YNCE0007C-RA;product=RPR1;transcript_id=NR_132166.1'
+......WARNING_TRANSCRIPT_NOT_FOUND: Cannot find transcript 'NR_132171.1'. Created transcript 'NR_132171.1' and gene 'GENE_exon-NR_132171.1-1' for NC_001137.3	RefSeq	EXON	441986	442507	+
+	dbxref : GeneID:9164887,SGD:S000006491,GenBank:NR_132171.1
+	experiment : EXISTENCE:direct assay:GO:0005737 cytoplasm [PMID:18418087],EXISTENCE:direct assay:GO:0005786 signal recognition particle%2C endoplasmic reticulum targeting [PMID:7925282],EXISTENCE:direct assay:GO:0006614 SRP-dependent cotranslational protein targeting to membrane [PMID:10921896],EXISTENCE:mutant phenotype:GO:0006614 SRP-dependent cotranslational protein targeting to membrane [PMID:1655273],EXISTENCE:mutant phenotype:GO:0045047 protein targeting to ER [PMID:7925282]
+	gbkey : ncRNA
+	gene : SCR1
+	id : exon-NR_132171.1-1
+	locus_tag : YNCE0024W
+	note : RNA subunit of the Signal Recognition Particle (SRP)
+	orig_transcript_id : gnl|ASM:GCA_000146045|mrna.YNCE0024W-RA
+	parent : NR_132171.1
+	product : SCR1
+	source : RefSeq
+	transcript_id : NR_132171.1
+	type : exon
+. File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 7485	'NC_001137.3	RefSeq	exon	441987	442508	.	+	.	ID=exon-NR_132171.1-1;Parent=NR_132171.1;Dbxref=GeneID:9164887,SGD:S000006491,GenBank:NR_132171.1;Note=RNA subunit of the Signal Recognition Particle (SRP);experiment=EXISTENCE:direct assay:GO:0005737 cytoplasm [PMID:18418087],EXISTENCE:direct assay:GO:0005786 signal recognition particle%2C endoplasmic reticulum targeting [PMID:7925282],EXISTENCE:direct assay:GO:0006614 SRP-dependent cotranslational protein targeting to membrane [PMID:10921896],EXISTENCE:mutant phenotype:GO:0006614 SRP-dependent cotranslational protein targeting to membrane [PMID:1655273],EXISTENCE:mutant phenotype:GO:0045047 protein targeting to ER [PMID:7925282];gbkey=ncRNA;gene=SCR1;locus_tag=YNCE0024W;orig_transcript_id=gnl|ASM:GCA_000146045|mrna.YNCE0024W-RA;product=SCR1;transcript_id=NR_132171.1'
+.......WARNING_TRANSCRIPT_NOT_FOUND: Cannot find transcript 'NR_132176.1'. Created transcript 'NR_132176.1' and gene 'GENE_exon-NR_132176.1-1' for NC_001139.9	RefSeq	EXON	33108	35012	-
+	dbxref : GeneID:23547379,SGD:S000144910,GenBank:NR_132176.1
+	experiment : EXISTENCE:direct assay:GO:0010629 negative regulation of gene expression [PMID:21300780]
+	gbkey : ncRNA
+	gene : RME3
+	id : exon-NR_132176.1-1
+	locus_tag : YNCG0001C
+	note : Antisense transcript that represses the meiosis-specific ZIP2 gene%3B expressed in haploid cells under sporulation inducing conditions%3B regulates ZIP2 in a cis-dependent manner%3B RME3 is repressed by the MAT a1/alpha2 complex in diploid cells
+	orig_transcript_id : gnl|ASM:GCA_000146045|mrna.YNCG0001C-RA
+	parent : NR_132176.1
+	product : RME3
+	source : RefSeq
+	transcript_id : NR_132176.1
+	type : exon
+. File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 8461	'NC_001139.9	RefSeq	exon	33109	35013	.	-	.	ID=exon-NR_132176.1-1;Parent=NR_132176.1;Dbxref=GeneID:23547379,SGD:S000144910,GenBank:NR_132176.1;Note=Antisense transcript that represses the meiosis-specific ZIP2 gene%3B expressed in haploid cells under sporulation inducing conditions%3B regulates ZIP2 in a cis-dependent manner%3B RME3 is repressed by the MAT a1/alpha2 complex in diploid cells;experiment=EXISTENCE:direct assay:GO:0010629 negative regulation of gene expression [PMID:21300780];gbkey=ncRNA;gene=RME3;locus_tag=YNCG0001C;orig_transcript_id=gnl|ASM:GCA_000146045|mrna.YNCG0001C-RA;product=RME3;transcript_id=NR_132176.1'
+.WARNING_TRANSCRIPT_NOT_FOUND: Cannot find transcript 'NR_132177.1'. Created transcript 'NR_132177.1' and gene 'GENE_exon-NR_132177.1-1' for NC_001139.9	RefSeq	EXON	141897	144119	-
+	dbxref : GeneID:23547380,SGD:S000144908,GenBank:NR_132177.1
+	experiment : EXISTENCE:direct assay:GO:0010629 negative regulation of gene expression [PMID:21300780]
+	gbkey : ncRNA
+	gene : RME2
+	id : exon-NR_132177.1-1
+	locus_tag : YNCG0006C
+	note : Antisense transcript initiated from the 3' end of the IME4 locus%3B expressed in haploids and interferes with IME4 expression through a cis-acting mechanism%3B RME2 expression is repressed by the MAT a1/alpha2 repressor complex
+	orig_transcript_id : gnl|ASM:GCA_000146045|mrna.YNCG0006C-RA
+	parent : NR_132177.1
+	product : RME2
+	source : RefSeq
+	transcript_id : NR_132177.1
+	type : exon
+. File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 8696	'NC_001139.9	RefSeq	exon	141898	144120	.	-	.	ID=exon-NR_132177.1-1;Parent=NR_132177.1;Dbxref=GeneID:23547380,SGD:S000144908,GenBank:NR_132177.1;Note=Antisense transcript initiated from the 3' end of the IME4 locus%3B expressed in haploids and interferes with IME4 expression through a cis-acting mechanism%3B RME2 expression is repressed by the MAT a1/alpha2 repressor complex;experiment=EXISTENCE:direct assay:GO:0010629 negative regulation of gene expression [PMID:21300780];gbkey=ncRNA;gene=RME2;locus_tag=YNCG0006C;orig_transcript_id=gnl|ASM:GCA_000146045|mrna.YNCG0006C-RA;product=RME2;transcript_id=NR_132177.1'
+.......................WARNING_TRANSCRIPT_NOT_FOUND: Cannot find transcript 'NR_172476.1'. Created transcript 'NR_172476.1' and gene 'GENE_exon-NR_172476.1-1' for NC_001140.6	RefSeq	EXON	378253	379236	+
+	dbxref : GeneID:65052916,SGD:S000303809,GenBank:NR_172476.1
+	gbkey : ncRNA
+	gene : SUT169
+	id : exon-NR_172476.1-1
+	locus_tag : YNCH0011W
+	note : Antisense transcript%3B upregulates sporulation-specific gene SPS100 upon entry into starvation or sporulation%3B functions by changing relative expression of SPS100 mRNA isoforms from short%2C unstable transcript to long%2C stable species%2C suggesting novel mechanism of antisense-dependent gene regulation via mRNA isoform switching
+	orig_transcript_id : gnl|ASM:GCA_000146045|mrna.YNCH0011W-RA
+	parent : NR_172476.1
+	product : SUT169
+	source : RefSeq
+	transcript_id : NR_172476.1
+	type : exon
+. File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 11765	'NC_001140.6	RefSeq	exon	378254	379237	.	+	.	ID=exon-NR_172476.1-1;Parent=NR_172476.1;Dbxref=GeneID:65052916,SGD:S000303809,GenBank:NR_172476.1;Note=Antisense transcript%3B upregulates sporulation-specific gene SPS100 upon entry into starvation or sporulation%3B functions by changing relative expression of SPS100 mRNA isoforms from short%2C unstable transcript to long%2C stable species%2C suggesting novel mechanism of antisense-dependent gene regulation via mRNA isoform switching;gbkey=ncRNA;gene=SUT169;locus_tag=YNCH0011W;orig_transcript_id=gnl|ASM:GCA_000146045|mrna.YNCH0011W-RA;product=SUT169;transcript_id=NR_172476.1'
+...WARNING_GENE_NOT_FOUND: Gene 'null' (NC_001133.9:218140-219145) does not include 'gene-YIL175W' (NC_001141.2:9183-9500). Created new gene 'null.4' (NC_001141.2:9183-9500). File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 12172	'NC_001141.2	RefSeq	pseudogene	9183	9500	.	+	.	ID=gene-YIL175W;Dbxref=GeneID:854632,SGD:S000001437;Name=YIL175W;Note=hypothetical protein%3B classified as pseudogene because there is no ATG at the beginning of this ORF;gbkey=Gene;gene_biotype=pseudogene;locus_tag=YIL175W;pseudo=true'
+WARNING_GENE_NOT_FOUND: Gene 'null' (NC_001133.9:218140-219145) does not include 'gene-YIL174W' (NC_001141.2:9469-9696). Created new gene 'null.5' (NC_001141.2:9469-9696). File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 12175	'NC_001141.2	RefSeq	pseudogene	9469	9696	.	+	.	ID=gene-YIL174W;Dbxref=GeneID:854633,SGD:S000001436;Name=YIL174W;Note=hypothetical protein;gbkey=Gene;gene_biotype=pseudogene;locus_tag=YIL174W;pseudo=true'
+WARNING_GENE_NOT_FOUND: Gene 'null' (NC_001133.9:218140-219145) does not include 'gene-YIL171W' (NC_001141.2:19515-19844). Created new gene 'null.6' (NC_001141.2:19515-19844). File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 12187	'NC_001141.2	RefSeq	pseudogene	19515	19844	.	+	.	ID=gene-YIL171W;Dbxref=GeneID:2827704,SGD:S000001433;Name=YIL171W;Note=Possible pseudogene in strain S288C%3B YIL171W and the adjacent ORF%2C YIL170W/HXT12%2C together encode a non-functional member of the hexose transporter family;gbkey=Gene;gene_biotype=pseudogene;gene_synonym=HXT12;locus_tag=YIL171W;pseudo=true'
+.......WARNING_GENE_NOT_FOUND: Gene 'null' (NC_001133.9:218140-219145) does not include 'gene-YIR043C' (NC_001141.2:437043-438179). Created new gene 'null.7' (NC_001141.2:437043-438179). File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 13128	'NC_001141.2	RefSeq	pseudogene	437043	438179	.	-	.	ID=gene-YIR043C;Dbxref=GeneID:854861;Name=YIR043C;gbkey=Gene;gene_biotype=pseudogene;gene_synonym=YIR044C;locus_tag=YIR043C;pseudo=true'
+.....
+		10000	..................WARNING_GENE_NOT_FOUND: Gene 'null' (NC_001133.9:218140-219145) does not include 'gene-YLL017W' (NC_001144.5:112234-112545). Created new gene 'null.8' (NC_001144.5:112234-112545). File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 16387	'NC_001144.5	RefSeq	pseudogene	112234	112545	.	+	.	ID=gene-YLL017W;Dbxref=GeneID:2827706,SGD:S000003940;Name=YLL017W;Note=Non-essential Ras guanine nucleotide exchange factor (GEF)%3B localized to the membrane%3B expressed in poor nutrient conditions and on nonfermentable carbon sources%3B contains a stop codon in S288C%2C full-length gene includes YLL016W%3B SDC25 has a paralog%2C CDC25%2C that arose from the whole genome duplication;gbkey=Gene;gene_biotype=pseudogene;gene_synonym=SDC25;locus_tag=YLL017W;pseudo=true'
+.................WARNING_TRANSCRIPT_NOT_FOUND: Cannot find transcript 'NR_172477.1'. Created transcript 'NR_172477.1' and gene 'GENE_exon-NR_172477.1-1' for NC_001145.3	RefSeq	EXON	23563	26577	+
+	dbxref : GeneID:65052917,SGD:S000303814,GenBank:NR_172477.1
+	gbkey : ncRNA
+	id : exon-NR_172477.1-1
+	locus_tag : YNCM0001W
+	note : Antisense to PHO84 and beginning of YML122C%3B represses transcription of PHO84 through histone deacetylation
+	orig_transcript_id : gnl|ASM:GCA_000146045|mrna.YNCM0001W-RA
+	parent : NR_172477.1
+	product : PHO84 lncRNA
+	source : RefSeq
+	transcript_id : NR_172477.1
+	type : exon
+. File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 18613	'NC_001145.3	RefSeq	exon	23564	26578	.	+	.	ID=exon-NR_172477.1-1;Parent=NR_172477.1;Dbxref=GeneID:65052917,SGD:S000303814,GenBank:NR_172477.1;Note=Antisense to PHO84 and beginning of YML122C%3B represses transcription of PHO84 through histone deacetylation;gbkey=ncRNA;locus_tag=YNCM0001W;orig_transcript_id=gnl|ASM:GCA_000146045|mrna.YNCM0001W-RA;product=PHO84 lncRNA;transcript_id=NR_172477.1'
+.........................WARNING_TRANSCRIPT_NOT_FOUND: Cannot find transcript 'NR_132251.1'. Created transcript 'NR_132251.1' and gene 'GENE_exon-NR_132251.1-1' for NC_001146.8	RefSeq	EXON	585586	585925	+
+	dbxref : GeneID:9164967,SGD:S000007436,GenBank:NR_132251.1
+	experiment : EXISTENCE:direct assay:GO:0000172 ribonuclease MRP complex [PMID:1398074],EXISTENCE:direct assay:GO:0006364 rRNA processing [PMID:8602511],EXISTENCE:mutant phenotype:GO:0000171 ribonuclease MRP activity [PMID:8247008|PMID:8602511|PMID:8290578],EXISTENCE:mutant phenotype:GO:0006364 rRNA processing [PMID:8247008|PMID:8290578],EXISTENCE:mutant phenotype:GO:0006397 mRNA processing [PMID:22977255],EXISTENCE:mutant phenotype:GO:0045787 positive regulation of cell cycle [PMID:12136008]
+	gbkey : ncRNA
+	gene : NME1
+	id : exon-NR_132251.1-1
+	locus_tag : YNCN0013W
+	note : RNA component of RNase MRP%3B RNase MRP cleaves pre-rRNA and has a role in cell cycle-regulated degradation of daughter cell-specific mRNAs%3B human ortholog is implicated in cartilage-hair hypoplasia (CHH)
+	orig_transcript_id : gnl|ASM:GCA_000146045|mrna.YNCN0013W-RA
+	parent : NR_132251.1
+	product : NME1
+	source : RefSeq
+	transcript_id : NR_132251.1
+	type : exon
+. File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 22004	'NC_001146.8	RefSeq	exon	585587	585926	.	+	.	ID=exon-NR_132251.1-1;Parent=NR_132251.1;Dbxref=GeneID:9164967,SGD:S000007436,GenBank:NR_132251.1;Note=RNA component of RNase MRP%3B RNase MRP cleaves pre-rRNA and has a role in cell cycle-regulated degradation of daughter cell-specific mRNAs%3B human ortholog is implicated in cartilage-hair hypoplasia (CHH);experiment=EXISTENCE:direct assay:GO:0000172 ribonuclease MRP complex [PMID:1398074],EXISTENCE:direct assay:GO:0006364 rRNA processing [PMID:8602511],EXISTENCE:mutant phenotype:GO:0000171 ribonuclease MRP activity [PMID:8247008|PMID:8602511|PMID:8290578],EXISTENCE:mutant phenotype:GO:0006364 rRNA processing [PMID:8247008|PMID:8290578],EXISTENCE:mutant phenotype:GO:0006397 mRNA processing [PMID:22977255],EXISTENCE:mutant phenotype:GO:0045787 positive regulation of cell cycle [PMID:12136008];gbkey=ncRNA;gene=NME1;locus_tag=YNCN0013W;orig_transcript_id=gnl|ASM:GCA_000146045|mrna.YNCN0013W-RA;product=NME1;transcript_id=NR_132251.1'
+...WARNING_GENE_NOT_FOUND: Gene 'null' (NC_001133.9:218140-219145) does not include 'gene-YOL153C' (NC_001147.6:36822-38567). Created new gene 'null.9' (NC_001147.6:36822-38567). File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 22520	'NC_001147.6	RefSeq	pseudogene	36822	38567	.	-	.	ID=gene-YOL153C;Dbxref=GeneID:854012;Name=YOL153C;gbkey=Gene;gene_biotype=pseudogene;locus_tag=YOL153C;pseudo=true'
+..................WARNING_GENE_NOT_FOUND: Gene 'null' (NC_001133.9:218140-219145) does not include 'gene-YPL276W' (NC_001148.4:17948-18385). Created new gene 'null.10' (NC_001148.4:17948-18385). File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 24863	'NC_001148.4	RefSeq	pseudogene	17948	18385	.	+	.	ID=gene-YPL276W;Dbxref=GeneID:2827705,SGD:S000006197;Name=YPL276W;Note=NAD(+)-dependent formate dehydrogenase%3B may protect cells from exogenous formate%3B YPL275W and YPL276W comprise a continuous open reading frame in some S. cerevisiae strains but not in the genomic reference strain S288C;gbkey=Gene;gene_biotype=pseudogene;gene_synonym=FDH2;locus_tag=YPL276W;pseudo=true'
+.WARNING_TRANSCRIPT_NOT_FOUND: Cannot find transcript 'NR_172478.1'. Created transcript 'NR_172478.1' and gene 'GENE_exon-NR_172478.1-1' for NC_001148.4	RefSeq	EXON	79561	82647	+
+	dbxref : GeneID:65052918,SGD:S000303815,GenBank:NR_172478.1
+	gbkey : ncRNA
+	id : exon-NR_172478.1-1
+	locus_tag : YNCP0002W
+	note : Antisense to GAL4/YPL248C%3B influences expression of GAL4 mRNA
+	orig_transcript_id : gnl|ASM:GCA_000146045|mrna.YNCP0002W-RA
+	parent : NR_172478.1
+	product : GAL4 lncRNA
+	source : RefSeq
+	transcript_id : NR_172478.1
+	type : exon
+. File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 25004	'NC_001148.4	RefSeq	exon	79562	82648	.	+	.	ID=exon-NR_172478.1-1;Parent=NR_172478.1;Dbxref=GeneID:65052918,SGD:S000303815,GenBank:NR_172478.1;Note=Antisense to GAL4/YPL248C%3B influences expression of GAL4 mRNA;gbkey=ncRNA;locus_tag=YNCP0002W;orig_transcript_id=gnl|ASM:GCA_000146045|mrna.YNCP0002W-RA;product=GAL4 lncRNA;transcript_id=NR_172478.1'
+...............WARNING_TRANSCRIPT_NOT_FOUND: Exon's parent 'gene-Q0158' is a Gene instead of a transcript. Created transcript 'TRANSCRIPT_gene-Q0158' for NC_001224.1	RefSeq	EXON	58008	60723	+
+	dbxref : GeneID:9164988,SGD:S000007288
+	exon_number : 1
+	gbkey : exon
+	gene : 21S_RRNA
+	id : id-Q0158-1
+	locus_tag : Q0158
+	number : 1
+	parent : gene-Q0158
+	source : RefSeq
+	type : exon
+. File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 27090	'NC_001224.1	RefSeq	exon	58009	60724	.	+	.	ID=id-Q0158-1;Parent=gene-Q0158;Dbxref=GeneID:9164988,SGD:S000007288;exon_number=1;gbkey=exon;gene=21S_RRNA;locus_tag=Q0158;number=1'
+00:00:00 
+	Total: 19795 markers added.
+00:00:00 Create exons from CDS (if needed): 
+00:00:00 Exons created for 0 transcripts.
+00:00:00 Deleting redundant exons (if needed): 
+00:00:00 	Total transcripts with deleted exons: 0
+00:00:00 Collapsing zero length introns (if needed): 
+00:00:00 	Total collapsed transcripts: 0
+00:00:00 	Reading sequences   :
+00:00:00 	FASTA file: '/Users/sudhasrawantika/tools/snpEff/data/genomes/yeast_R64_RefSeq.fa' not found.
+00:00:00 	Reading FASTA file: '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/sequences.fa'
+00:00:00 		Reading sequence 'NC_001133.9', length: 230218
+00:00:00 		Adding genomic sequences to genes: 
+00:00:00 	Done (99 sequences added).
+00:00:00 		Adding genomic sequences to exons: 
+00:00:00 	Done (106 sequences added, 0 ignored).
+00:00:00 		Reading sequence 'NC_001134.8', length: 813184
+00:00:00 		Adding genomic sequences to genes: 
+00:00:00 	Done (424 sequences added).
+00:00:00 		Adding genomic sequences to exons: 
+00:00:00 	Done (463 sequences added, 0 ignored).
+00:00:00 		Reading sequence 'NC_001135.5', length: 316620
+00:00:00 		Adding genomic sequences to genes: 
+00:00:00 	Done (177 sequences added).
+00:00:00 		Adding genomic sequences to exons: 
+00:00:00 	Done (195 sequences added, 0 ignored).
+00:00:00 		Reading sequence 'NC_001136.10', length: 1531933
+00:00:00 		Adding genomic sequences to genes: 
+00:00:00 	Done (786 sequences added).
+00:00:00 		Adding genomic sequences to exons: 
+00:00:00 	Done (839 sequences added, 0 ignored).
+00:00:00 		Reading sequence 'NC_001137.3', length: 576874
+00:00:00 		Adding genomic sequences to genes: 
+00:00:00 	Done (307 sequences added).
+00:00:00 		Adding genomic sequences to exons: 
+00:00:00 	Done (333 sequences added, 0 ignored).
+00:00:00 		Reading sequence 'NC_001138.5', length: 270161
+00:00:00 		Adding genomic sequences to genes: 
+00:00:00 	Done (140 sequences added).
+00:00:00 		Adding genomic sequences to exons: 
+00:00:00 	Done (156 sequences added, 0 ignored).
+00:00:00 		Reading sequence 'NC_001139.9', length: 1090940
+00:00:00 		Adding genomic sequences to genes: 
+00:00:00 	Done (571 sequences added).
+00:00:00 		Adding genomic sequences to exons: 
+00:00:00 	Done (620 sequences added, 0 ignored).
+00:00:00 		Reading sequence 'NC_001140.6', length: 562643
+00:00:00 		Adding genomic sequences to genes: 
+00:00:00 	Done (300 sequences added).
+00:00:00 		Adding genomic sequences to exons: 
+00:00:00 	Done (331 sequences added, 0 ignored).
+00:00:00 		Reading sequence 'NC_001141.2', length: 439888
+00:00:00 		Adding genomic sequences to genes: 
+00:00:00 	Done (228 sequences added).
+00:00:00 		Adding genomic sequences to exons: 
+00:00:00 	Done (244 sequences added, 0 ignored).
+00:00:00 		Reading sequence 'NC_001142.9', length: 745751
+00:00:00 		Adding genomic sequences to genes: 
+00:00:00 	Done (383 sequences added).
+00:00:00 		Adding genomic sequences to exons: 
+00:00:00 	Done (414 sequences added, 0 ignored).
+00:00:00 		Reading sequence 'NC_001143.9', length: 666816
+00:00:00 		Adding genomic sequences to genes: 
+00:00:00 	Done (337 sequences added).
+00:00:00 		Adding genomic sequences to exons: 
+00:00:00 	Done (355 sequences added, 0 ignored).
+00:00:00 		Reading sequence 'NC_001144.5', length: 1078177
+00:00:00 		Adding genomic sequences to genes: 
+00:00:00 	Done (541 sequences added).
+00:00:00 		Adding genomic sequences to exons: 
+00:00:00 	Done (605 sequences added, 0 ignored).
+00:00:00 		Reading sequence 'NC_001145.3', length: 924431
+00:00:00 		Adding genomic sequences to genes: 
+00:00:00 	Done (496 sequences added).
+00:00:00 		Adding genomic sequences to exons: 
+00:00:00 	Done (543 sequences added, 0 ignored).
+00:00:00 		Reading sequence 'NC_001146.8', length: 784333
+00:00:00 		Adding genomic sequences to genes: 
+00:00:00 	Done (412 sequences added).
+00:00:00 		Adding genomic sequences to exons: 
+00:00:00 	Done (443 sequences added, 0 ignored).
+00:00:00 		Reading sequence 'NC_001147.6', length: 1091291
+00:00:00 		Adding genomic sequences to genes: 
+00:00:01 	Done (570 sequences added).
+00:00:01 		Adding genomic sequences to exons: 
+00:00:01 	Done (595 sequences added, 0 ignored).
+00:00:01 		Reading sequence 'NC_001148.4', length: 948066
+00:00:01 		Adding genomic sequences to genes: 
+00:00:01 	Done (485 sequences added).
+00:00:01 		Adding genomic sequences to exons: 
+00:00:01 	Done (530 sequences added, 0 ignored).
+00:00:01 		Reading sequence 'NC_001224.1', length: 85779
+00:00:01 		Adding genomic sequences to genes: 
+00:00:01 	Done (35 sequences added).
+00:00:01 		Adding genomic sequences to exons: 
+00:00:01 	Done (80 sequences added, 0 ignored).
+00:00:01 	Total: 6852 sequences added, 0 sequences ignored.
+00:00:01 Finishing up genome
+00:00:01 Adjusting transcripts: 
+00:00:01 Adjusting genes: 
+00:00:01 Adjusting chromosomes lengths: 
+00:00:01 Ranking exons: 
+................................................................00:00:01 Create UTRs from CDS (if needed): 
+00:00:01 Correcting exons based on frame information.
+	
+00:00:01 
+00:00:01 Remove empty chromosomes: 
+00:00:01 Marking as 'coding' from CDS information: 
+00:00:01 Done: 0 transcripts marked
+00:00:01 
+00:00:01 #-----------------------------------------------
+# Genome name                : 'Saccharomyces cerevisiae R64 RefSeq'
+# Genome version             : 'yeast_R64_RefSeq'
+# Genome ID                  : 'yeast_R64_RefSeq[0]'
+# Has protein coding info    : true
+# Has Tr. Support Level info : true
+# Genes                      : 6506
+# Protein coding genes       : 6338
+#-----------------------------------------------
+# Transcripts                : 6496
+# Avg. transcripts per gene  : 1.00
+# TSL transcripts            : 0
+#-----------------------------------------------
+# Checked transcripts        : 
+#               AA sequences :      0 ( 0.00% )
+#              DNA sequences :      0 ( 0.00% )
+#-----------------------------------------------
+# Protein coding transcripts : 6338
+#              Length errors :    226 ( 3.57% )
+#  STOP codons in CDS errors :    140 ( 2.21% )
+#         START codon errors :    298 ( 4.70% )
+#        STOP codon warnings :    121 ( 1.91% )
+#              UTR sequences :      0 ( 0.00% )
+#               Total Errors :    349 ( 5.51% )
+# WARNING                    : No protein coding transcript has UTR
+#-----------------------------------------------
+# Cds                        : 6386
+# Exons                      : 6852
+# Exons with sequence        : 6852
+# Exons without sequence     : 0
+# Avg. exons per transcript  : 1.05
+# WARNING                    : No mitochondrion chromosome found
+#-----------------------------------------------
+# Number of chromosomes      : 17
+# Chromosomes                : Format 'chromo_name size codon_table'
+#		'NC_001136.10'	1531933	Standard
+#		'NC_001147.6'	1091291	Standard
+#		'NC_001139.9'	1090940	Standard
+#		'NC_001144.5'	1078177	Standard
+#		'NC_001148.4'	948066	Standard
+#		'NC_001145.3'	924431	Standard
+#		'NC_001134.8'	813184	Standard
+#		'NC_001146.8'	784333	Standard
+#		'NC_001142.9'	745751	Standard
+#		'NC_001143.9'	666816	Standard
+#		'NC_001137.3'	576874	Standard
+#		'NC_001140.6'	562643	Standard
+#		'NC_001141.2'	439888	Standard
+#		'NC_001135.5'	316620	Standard
+#		'NC_001138.5'	270161	Standard
+#		'NC_001133.9'	230218	Standard
+#		'NC_001224.1'	85779	Yeast_Mitochondrial
+#-----------------------------------------------
+
+00:00:01 Caracterizing exons by splicing (stage 1) : 
+	......
+00:00:01 Caracterizing exons by splicing (stage 2) : 
+	......00:00:01 done.
+00:00:01 [Optional] Rare amino acid annotations
+00:00:01 Done.
+00:00:01 CDS check (FASTA file): '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/cds.fa'
+
+00:00:01 Checking database using CDS sequences
+00:00:01 Reading CDSs from file '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/cds.fa'...
+00:00:01 done (12028 CDSs).
+00:00:01 Comparing CDS...
+	Labels:
+		'+' : OK
+		'.' : Missing
+		'*' : Error
+	+++.+++++++++++++++.++++++++++.++++++++.+++++.+++++.++++++++.+.+++++++++.+++++++++++++++++++++++++++
+	+++.+++.++++++++++++.+++++.++++++++++++++.+.+++++++++++++++++++.+++.++++++..+*++++++.++.++..++++++++
+	+++++++++++++.+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++*
+	++++++++++++*+++++++++++++++++++++++++++*+*+++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+	++++++++++++++++..++++++++++.+.++++++++++.+.++++++.+++++++.++++++.++++++.+.++++++++++++++++++++.++++
+	++++++++.++++++++++++++++*.++++++*++++++.++++..++.+++++++.++++*.+++++++++++++++.+++++++++++++++++.++
+	+++++++++++.++*+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+	+++++++++++++++*+++++++++++++++++++++++++++.+++++++++++++++++++++++++++++++++.+++++++++++.++++++.+++
+	++.++++.+++++++++++*+++..++++++.+++++++++++++++++++++++.++++++++++++++++++++++++++++++++++++++++++++
+	+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++.+++++++++++++.+++.++++++++++++.+++++
+	++++.++++++++++++.++++++++++++++++++++++++++++.++++++++++++++++.+.+++.+++++.+++++++++*+++++.+++++++.
+	+++++.++++++.++++++.++++++.++.+++++++.+++++.++++++++++++++++++++.++++++++++++++++++++*++++++++++++++
+	++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+	+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++*++++++++++
+	.++++.+++++.+++++++++++.++++++++.*+++++++.++++++++++++++++++.++++++++.++++++++++++++++++++++++++++++
+	++++.+++++++++++++++++++.+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+	++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+	.++++++++++++++++++++++.++++++++++++++++++++++++++++.+++.+++++++.++++++++++++.+++++++++++++++++.++++
+	+++++++++++++++++++++++++++++++++++.++++++*++.+++..+++++++++.+++.++.++++++.+++++++++++++++.+++++++++
+	++++++++++++++++++++++++++*++++++++++++++++++++++++++++++++++++++++++++++++++++++++.++++++++++++++++
+	++++++++++++++++++.++++*++++++++++++++++++++++++++++++++++++++++++++++++++++++++*+++++.+++++++++++++
+	++++*+++++++++++++++++++++*+++++++++++++++++++++++*+++++++++++++++++++++++++++++++++++++++++++++++++
+	++++++++++++++++++++++++++++++++++++++++..+++++++..++++.+.+++++++.+++++++++.++++++++++.++++++++++.++
+	+++.+++.++++++++.++++++++++++++++++++++++.+++++++++++++.+++++.++++++++++++.+++.++.++++++++++++++++++
+	++.+++.+++.+++++.+++++++++++++++.++++++++++++++++.++++++++++++++++++++++++++++++++++++++++++++++++++
+	++++++.++++++++*+.++*++++++++.++++*.+++++*++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+	++++++++++.+++++.+++++++++++++++++++++++++++++++++++++++++++++.+++++++++++++++++++++++++.++++.++++++
+	++++++++.++++++++++++++++++++++++++++++++++++++.++.+++++++++++++.++++++++++++++.+++.++++.++++++.++++
+	+++.++.+++++++++++++++++.++++.+++++++++++++++++++++++++++++++++++++++++++++++*++++++++++++++++++++++
+	+++++++++++++++++++++++.+++.++++++.*+++++++++++++++++++++++++++++++++++++++++++.++++++++++++++++++++
+	++++.+++++++++++++++++++++++++++.+++++++++++++++++++++++.++++++++.+.++++++++++.++++++++++++++++++++.
+	++*++++++++++.++++++++++++++++++++++++++++++++++++++++++++++++++++++++++.++++++++++++++++++++++++.++
+	+++++++++++.+++++++++++.+++++..+++++++++++.+++++++++..+++++++++++++++++++.++++++++++++.+++++++++++++
+	++++++++++++++++++++++++++++++++++++++++++++++++++++++++++*+++++++++++++++++++++++++++++++++++++++++
+	+++++++++++++++++++++++++++++++++++++++.++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+	++++++++++++++++*+.++++++++++++++++.++++++++++++++++++++++++.+++++++.+++++++++++++++++++++++++++++++
+	+++++++++++++++++++++++++++++++++++++++++++++++++++++.++++++++++++++*++++++++++++++++++++.++++++++++
+	.+++.+++++++++++++++++*++++++++.++++++++++++.+++++++++++++++++++++++++++++++++++++++++++++++++++++++
+	++++++++++++++++++++++.+++++++++++++++++++++++++++++++++++++++++.+++++++.++++..++++++++++++++++++.+.
+	++++++++++++++++++++++++++++++++++++++++++++.++++++++++++++++++++++++++++.++++++.+++++++++++++++++++
+	++++.++++++++++++++++++.++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+	++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++.+++++++++++++
+	++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++.++++++++++++.+++++++++.++++++++
+	++++++++++++++*+++++++.+++++++++++++..++++++++++++++++++.+++++.+++++++++++++++++++++++++++++.+++++++
+	++++++++++++++++++++++++++.+++++++++++++++++.+++.+++++++++++++++++++++++++++++++++++++++++++++++++++
+	+++++++++++++.++.++++++++++++++++++++++++++++++++++++++++++++++..++++++++++++++++++++++++++++++++++.
+	+++++++++++++++++++++++++++++++.+++++++++*++++++++++++++.+++++++++++++++++++++++++++++++++++++++++++
+	++++++++++++++++.+++++++++++++.+++++++++++++++++++++++++++.+++++++++++++++++++++++++++++++++++++++++
+	++++++++++++++++++++++.+++++++++++++++++.++++++++++++++++++++++++++++++++++++++++++++.+.++++++.+++++
+	+++++++++.+++++.++.+++++++++++.+++.++.++++.+*+++++.+++++++..+.++++++.++++++++++++++++++++.++++++++.+
+	++++.++++++++*+++.++++++++.+++++++++++.+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+	+++++++++++++++++++++++++++*+++++++++++++++++++++++++++++++++++++++++++++++*++++++++++*+++++++++++++
+	+++++++++++++++++++++++++++++++++++++++++++.+++++++++.++++*++++++.+++++.++.++++.++++++*+++++++++++++
+	+++++.+++++++++++++++++++++++.++++++++++++++++++++++++.+++.+++++.+++++.++++++++++++++++++++.+.+.+.++
+	+++++++++++++++.+++++++++++++++.+++++++++++++++++++++.++++++++++++++++++++++++++++++++++++++++++.++.
+	++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+	+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++.+++++++++++.++
+	.++++++.++++++++.+++++++.*++++++.++++++.++++.++++..+++++.++++++.+++++++++++++++.++++.++++.++++++++++
+	+++++++++++.++++++++++*++++++++++++++++++++++++++++++++++++++++++++++++++..+++++++++++++++++++++++++
+	++++++++++*+++++++++++++++++++++++++++++++++++++++++++++++.+++++++++.+++++++++++++++++++.+++++++++++
+	++++..+++++++++++++++++++++++++++..++.++++++++++.+++++++++++++..+++++++++++.++++.+++++.++.+++.++..++
+	++++.++++..++++++++++++.+++.++.+++.++.++.+++++++++++++.++++++++++++++.++++++++++++++++++++++++++++++
+	+++++++++*+++++++++++.++++++++++++++++++++.++++++++.+++++++++++++++++*++++++++++++++++++++++++++++++
+	++++++++++++++++++++++++++++++++++++++
+	CDS check:	yeast_R64_RefSeq	OK: 5974	Warnings: 0	Not found: 475	Errors: 47	Error percentage: 0.7806012290317222%
+00:00:01 done
+00:00:01 Protein check file: '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/protein.fa'
+
+00:00:01 Checking database using protein sequences
+00:00:01 Reading proteins from file '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/protein.fa'...
+00:00:01 done (12028 Proteins).
+00:00:01 Comparing Proteins...
+	Labels:
+		'+' : OK
+		'.' : Missing
+		'*' : Error
+	+++.+++++++++++++++.++++++++++.++++++++.+++++.+++++.++++++++.+.+++++++++.++++++++++++++++++++++++++
+	++++.+++.++++++++++++.+++++.++++++++++++++.+.+++++++++++++++++++.+++.++++++..+*++++++.++.++..+++++++
+	++++++++++++++.+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+	*++++++++++++*+++++++++++++++++++++++++++*+*++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+	+++++++++++++++++..++++++++++.+.++++++++++.+.++++++.+++++++.++++++.++++++.+.++++++++++++++++++++.+++
+	+++++++++.++++++++++++++++*.++++++*++++++.++++..++.+++++++.++++*.+++++++++++++++.+++++++++++++++++.+
+	++++++++++++.++*++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+	++++++++++++++++*+++++++++++++++++++++++++++.+++++++++++++++++++++++++++++++++.+++++++++++.++++++.++
+	+++.++++.+++++++++++*+++..++++++.+++++++++++++++++++++++.+++++++++++++++++++++++++++++++++++++++++++
+	++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++.+++++++++++++.+++.++++++++++++.++++
+	+++++.++++++++++++.++++++++++++++++++++++++++++.++++++++++++++++.+.+++.+++++.+++++++++*+++++.+++++++
+	.+++++.++++++.++++++.++++++.++.+++++++.+++++.++++++++++++++++++++.++++++++++++++++++++*+++++++++++++
+	++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+	++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++*+++++++++
+	+.++++.+++++.+++++++++++.++++++++.*+++++++.++++++++++++++++++.++++++++.+++++++++++++++++++++++++++++
+	+++++.+++++++++++++++++++.++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+	++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+	+.++++++++++++++++++++++.++++++++++++++++++++++++++++.+++.+++++++.++++++++++++.+++++++++++++++++.+++
+	++++++++++++++++++++++++++++++++++++.++++++*++.+++..+++++++++.+++.++.++++++.+++++++++++++++.++++++++
+	+++++++++++++++++++++++++++*++++++++++++++++++++++++++++++++++++++++++++++++++++++++.+++++++++++++++
+	+++++++++++++++++++.++++*++++++++++++++++++++++++++++++++++++++++++++++++++++++++*+++++.++++++++++++
+	+++++*+++++++++++++++++++++*+++++++++++++++++++++++*++++++++++++++++++++++++++++++++++++++++++++++++
+	+++++++++++++++++++++++++++++++++++++++++..+++++++..++++.+.+++++++.+++++++++.++++++++++.++++++++++.+
+	++++.+++.++++++++.++++++++++++++++++++++++.+++++++++++++.+++++.++++++++++++.+++.++.+++++++++++++++++
+	+++.+++.+++.+++++.+++++++++++++++.++++++++++++++++.+++++++++++++++++++++++++++++++++++++++++++++++++
+	+++++++.++++++++*+.++*++++++++.++++*.+++++*+++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+	+++++++++++.+++++.+++++++++++++++++++++++++++++++++++++++++++++.+++++++++++++++++++++++++.++++.+++++
+	+++++++++.++++++++++++++++++++++++++++++++++++++.++.+++++++++++++.++++++++++++++.+++.++++.++++++.+++
+	++++.++.+++++++++++++++++.++++.+++++++++++++++++++++++++++++++++++++++++++++++*+++++++++++++++++++++
+	++++++++++++++++++++++++.+++.++++++.*+++++++++++++++++++++++++++++++++++++++++++.+++++++++++++++++++
+	+++++.+++++++++++++++++++++++++++.+++++++++++++++++++++++.++++++++.+.++++++++++.++++++++++++++++++++
+	.++*++++++++++.++++++++++++++++++++++++++++++++++++++++++++++++++++++++++.++++++++++++++++++++++++.+
+	++++++++++++.+++++++++++.+++++..+++++++++++.+++++++++..+++++++++++++++++++.++++++++++++.++++++++++++
+	+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++*++++++++++++++++++++++++++++++++++++++++
+	++++++++++++++++++++++++++++++++++++++++.+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+	+++++++++++++++++*+.++++++++++++++++.++++++++++++++++++++++++.+++++++.++++++++++++++++++++++++++++++
+	++++++++++++++++++++++++++++++++++++++++++++++++++++++.++++++++++++++*++++++++++++++++++++.+++++++++
+	+.+++.+++++++++++++++++*++++++++.++++++++++++.++++++++++++++++++++++++++++++++++++++++++++++++++++++
+	+++++++++++++++++++++++.+++++++++++++++++++++++++++++++++++++++++.+++++++.++++..++++++++++++++++++.+
+	.++++++++++++++++++++++++++++++++++++++++++++.++++++++++++++++++++++++++++.++++++.++++++++++++++++++
+	+++++.++++++++++++++++++.+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+	+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++.++++++++++++
+	+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++.++++++++++++.+++++++++.+++++++
+	+++++++++++++++*+++++++.+++++++++++++..++++++++++++++++++.+++++.+++++++++++++++++++++++++++++.++++++
+	+++++++++++++++++++++++++++.+++++++++++++++++.+++.++++++++++++++++++++++++++++++++++++++++++++++++++
+	++++++++++++++.++.++++++++++++++++++++++++++++++++++++++++++++++..++++++++++++++++++++++++++++++++++
+	.+++++++++++++++++++++++++++++++.+++++++++*++++++++++++++.++++++++++++++++++++++++++++++++++++++++++
+	+++++++++++++++++.+++++++++++++.+++++++++++++++++++++++++++.++++++++++++++++++++++++++++++++++++++++
+	+++++++++++++++++++++++.+++++++++++++++++.++++++++++++++++++++++++++++++++++++++++++++.+.++++++.++++
+	++++++++++.+++++.++.+++++++++++.+++.++.++++.+*+++++.+++++++..+.++++++.++++++++++++++++++++.++++++++.
+	+++++.++++++++*+++.++++++++.+++++++++++.++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+	++++++++++++++++++++++++++++*+++++++++++++++++++++++++++++++++++++++++++++++*++++++++++*++++++++++++
+	++++++++++++++++++++++++++++++++++++++++++++.+++++++++.++++*++++++.+++++.++.++++.++++++*++++++++++++
+	++++++.+++++++++++++++++++++++.++++++++++++++++++++++++.+++.+++++.+++++.++++++++++++++++++++.+.+.+.+
+	++++++++++++++++.+++++++++++++++.+++++++++++++++++++++.++++++++++++++++++++++++++++++++++++++++++.++
+	.+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+	++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++.+++++++++++.+
+	+.++++++.++++++++.+++++++.*++++++.++++++.++++.++++..+++++.++++++.+++++++++++++++.++++.++++.+++++++++
+	++++++++++++.++++++++++*++++++++++++++++++++++++++++++++++++++++++++++++++..++++++++++++++++++++++++
+	+++++++++++*+++++++++++++++++++++++++++++++++++++++++++++++.+++++++++.+++++++++++++++++++.++++++++++
+	+++++..+++++++++++++++++++++++++++..++.++++++++++.+++++++++++++..+++++++++++.++++.+++++.++.+++.++..+
+	+++++.++++..++++++++++++.+++.++.+++.++.++.+++++++++++++.++++++++++++++.+++++++++++++++++++++++++++++
+	++++++++++*+++++++++++.++++++++++++++++++++.++++++++.+++++++++++++++++*+++++++++++++++++++++++++++++
+	+++++++++++++++++++++++++++++++++++++++00:00:01 
+
+	Protein check:	yeast_R64_RefSeq	OK: 5974	Not found: 317	Errors: 47	Error percentage: 0.7806012290317222%
+00:00:01 Saving database
+00:00:03 Saving sequences for chromosome 'NC_001136.10' to file '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/sequence.NC_001136.10.bin'
+00:00:03 Saving sequences for small chromosmes to file '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/sequence.bin'
+00:00:04 [Optional] Reading regulation elements: GFF
+WARNING_FILE_NOT_FOUND: Cannot read optional regulation file '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/regulation.gff', nothing done.
+00:00:04 [Optional] Reading regulation elements: BED 
+00:00:04 Cannot find optional regulation dir '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/regulation.bed/', nothing done.
+00:00:04 [Optional] Reading motifs: GFF
+WARNING_FILE_NOT_FOUND: Cannot open PWMs file /Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/pwms.bin. Nothing done
+00:00:04 Done
+00:00:04 Logging
+00:00:05 Checking for updates...
+00:00:07 Done.

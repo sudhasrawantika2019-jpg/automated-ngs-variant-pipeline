@@ -1,0 +1,608 @@
+00:00:00 SnpEff version SnpEff 5.4c (build 2026-02-23 07:25), by Pablo Cingolani
+00:00:00 Command: 'build'
+00:00:00 Building database for 'yeast_R64_RefSeq'
+00:00:00 Reading configuration file '/Users/sudhasrawantika/tools/snpEff/snpEff.config'. Genome: 'yeast_R64_RefSeq'
+00:00:00 Looking for config file: '/Users/sudhasrawantika/tools/snpEff/snpEff.config'
+00:00:00 Reading config file: /Users/sudhasrawantika/tools/snpEff/snpEff.config
+00:00:00 done
+00:00:00 Reading GFF3 data file  : '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff'
+00:00:00 Reading file '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff'
+WARNING_TRANSCRIPT_NOT_FOUND: Cannot find transcript 'rna-NM_001180043.1'. Created transcript 'rna-NM_001180043.1' and gene 'GENE_exon-NM_001180043.1-1' for NC_001133.9	RefSeq	EXON	1806	2168	-
+	dbxref : GeneID:851229,GenBank:NM_001180043.1
+	end_range : 2169,.
+	gbkey : mRNA
+	gene : PAU8
+	id : exon-NM_001180043.1-1
+	locus_tag : YAL068C
+	parent : rna-NM_001180043.1
+	partial : true
+	product : seripauperin PAU8
+	source : RefSeq
+	start_range : .,1807
+	transcript_id : NM_001180043.1
+	type : exon
+. File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 14	'NC_001133.9	RefSeq	exon	1807	2169	.	-	.	ID=exon-NM_001180043.1-1;Parent=rna-NM_001180043.1;Dbxref=GeneID:851229,GenBank:NM_001180043.1;end_range=2169,.;gbkey=mRNA;gene=PAU8;locus_tag=YAL068C;partial=true;product=seripauperin PAU8;start_range=.,1807;transcript_id=NM_001180043.1'
+WARNING_TRANSCRIPT_NOT_FOUND: Cannot find transcript 'rna-NM_001184582.1'. Created transcript 'rna-NM_001184582.1' and gene 'GENE_exon-NM_001184582.1-1' for NC_001133.9	RefSeq	EXON	2479	2706	+
+	dbxref : GeneID:1466426,GenBank:NM_001184582.1
+	end_range : 2707,.
+	gbkey : mRNA
+	id : exon-NM_001184582.1-1
+	locus_tag : YAL067W-A
+	parent : rna-NM_001184582.1
+	partial : true
+	product : uncharacterized protein
+	source : RefSeq
+	start_range : .,2480
+	transcript_id : NM_001184582.1
+	type : exon
+. File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 18	'NC_001133.9	RefSeq	exon	2480	2707	.	+	.	ID=exon-NM_001184582.1-1;Parent=rna-NM_001184582.1;Dbxref=GeneID:1466426,GenBank:NM_001184582.1;end_range=2707,.;gbkey=mRNA;locus_tag=YAL067W-A;partial=true;product=uncharacterized protein;start_range=.,2480;transcript_id=NM_001184582.1'
+WARNING_TRANSCRIPT_NOT_FOUND: Cannot find transcript 'rna-NM_001178208.1'. Created transcript 'rna-NM_001178208.1' and gene 'GENE_exon-NM_001178208.1-1' for NC_001133.9	RefSeq	EXON	7234	9015	-
+	dbxref : GeneID:851230,GenBank:NM_001178208.1
+	end_range : 9016,.
+	gbkey : mRNA
+	gene : SEO1
+	id : exon-NM_001178208.1-1
+	locus_tag : YAL067C
+	parent : rna-NM_001178208.1
+	partial : true
+	product : putative permease SEO1
+	source : RefSeq
+	start_range : .,7235
+	transcript_id : NM_001178208.1
+	type : exon
+. File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 22	'NC_001133.9	RefSeq	exon	7235	9016	.	-	.	ID=exon-NM_001178208.1-1;Parent=rna-NM_001178208.1;Dbxref=GeneID:851230,GenBank:NM_001178208.1;end_range=9016,.;gbkey=mRNA;gene=SEO1;locus_tag=YAL067C;partial=true;product=putative permease SEO1;start_range=.,7235;transcript_id=NM_001178208.1'
+WARNING_TRANSCRIPT_NOT_FOUND: Cannot find transcript 'rna-NM_001179897.1'. Created transcript 'rna-NM_001179897.1' and gene 'GENE_exon-NM_001179897.1-1' for NC_001133.9	RefSeq	EXON	11564	11950	-
+	dbxref : GeneID:851232,GenBank:NM_001179897.1
+	end_range : 11951,.
+	gbkey : mRNA
+	id : exon-NM_001179897.1-1
+	locus_tag : YAL065C
+	parent : rna-NM_001179897.1
+	partial : true
+	product : uncharacterized protein
+	source : RefSeq
+	start_range : .,11565
+	transcript_id : NM_001179897.1
+	type : exon
+. File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 27	'NC_001133.9	RefSeq	exon	11565	11951	.	-	.	ID=exon-NM_001179897.1-1;Parent=rna-NM_001179897.1;Dbxref=GeneID:851232,GenBank:NM_001179897.1;end_range=11951,.;gbkey=mRNA;locus_tag=YAL065C;partial=true;product=uncharacterized protein;start_range=.,11565;transcript_id=NM_001179897.1'
+WARNING_TRANSCRIPT_NOT_FOUND: Cannot find transcript 'rna-NM_001180042.1'. Created transcript 'rna-NM_001180042.1' and gene 'GENE_exon-NM_001180042.1-1' for NC_001133.9	RefSeq	EXON	12045	12425	+
+	dbxref : GeneID:851233,GenBank:NM_001180042.1
+	end_range : 12426,.
+	gbkey : mRNA
+	id : exon-NM_001180042.1-1
+	locus_tag : YAL064W-B
+	parent : rna-NM_001180042.1
+	partial : true
+	product : uncharacterized protein
+	source : RefSeq
+	start_range : .,12046
+	transcript_id : NM_001180042.1
+	type : exon
+. File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 31	'NC_001133.9	RefSeq	exon	12046	12426	.	+	.	ID=exon-NM_001180042.1-1;Parent=rna-NM_001180042.1;Dbxref=GeneID:851233,GenBank:NM_001180042.1;end_range=12426,.;gbkey=mRNA;locus_tag=YAL064W-B;partial=true;product=uncharacterized protein;start_range=.,12046;transcript_id=NM_001180042.1'
+WARNING_TRANSCRIPT_NOT_FOUND: Cannot find transcript 'rna-NM_001180041.1'. Created transcript 'rna-NM_001180041.1' and gene 'GENE_exon-NM_001180041.1-1' for NC_001133.9	RefSeq	EXON	13362	13742	-
+	dbxref : GeneID:851234,GenBank:NM_001180041.1
+	end_range : 13743,.
+	gbkey : mRNA
+	gene : TDA8
+	id : exon-NM_001180041.1-1
+	locus_tag : YAL064C-A
+	parent : rna-NM_001180041.1
+	partial : true
+	product : Tda8p
+	source : RefSeq
+	start_range : .,13363
+	transcript_id : NM_001180041.1
+	type : exon
+. File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 35	'NC_001133.9	RefSeq	exon	13363	13743	.	-	.	ID=exon-NM_001180041.1-1;Parent=rna-NM_001180041.1;Dbxref=GeneID:851234,GenBank:NM_001180041.1;end_range=13743,.;gbkey=mRNA;gene=TDA8;locus_tag=YAL064C-A;partial=true;product=Tda8p;start_range=.,13363;transcript_id=NM_001180041.1'
+WARNING_TRANSCRIPT_NOT_FOUND: Cannot find transcript 'rna-NM_001178206.2'. Created transcript 'rna-NM_001178206.2' and gene 'GENE_exon-NM_001178206.2-1' for NC_001133.9	RefSeq	EXON	21565	21849	+
+	dbxref : GeneID:851235,GenBank:NM_001178206.2
+	end_range : 21850,.
+	gbkey : mRNA
+	id : exon-NM_001178206.2-1
+	locus_tag : YAL064W
+	parent : rna-NM_001178206.2
+	partial : true
+	product : uncharacterized protein
+	source : RefSeq
+	start_range : .,21566
+	transcript_id : NM_001178206.2
+	type : exon
+. File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 39	'NC_001133.9	RefSeq	exon	21566	21850	.	+	.	ID=exon-NM_001178206.2-1;Parent=rna-NM_001178206.2;Dbxref=GeneID:851235,GenBank:NM_001178206.2;end_range=21850,.;gbkey=mRNA;locus_tag=YAL064W;partial=true;product=uncharacterized protein;start_range=.,21566;transcript_id=NM_001178206.2'
+WARNING_TRANSCRIPT_NOT_FOUND: Cannot find transcript 'rna-NM_001184642.1'. Created transcript 'rna-NM_001184642.1' and gene 'GENE_exon-NM_001184642.1-1' for NC_001133.9	RefSeq	EXON	22394	22684	-
+	dbxref : GeneID:1466427,GenBank:NM_001184642.1
+	end_range : 22685,.
+	gbkey : mRNA
+	id : exon-NM_001184642.1-1
+	locus_tag : YAL063C-A
+	parent : rna-NM_001184642.1
+	partial : true
+	product : uncharacterized protein
+	source : RefSeq
+	start_range : .,22395
+	transcript_id : NM_001184642.1
+	type : exon
+. File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 44	'NC_001133.9	RefSeq	exon	22395	22685	.	-	.	ID=exon-NM_001184642.1-1;Parent=rna-NM_001184642.1;Dbxref=GeneID:1466427,GenBank:NM_001184642.1;end_range=22685,.;gbkey=mRNA;locus_tag=YAL063C-A;partial=true;product=uncharacterized protein;start_range=.,22395;transcript_id=NM_001184642.1'
+WARNING_TRANSCRIPT_NOT_FOUND: Cannot find transcript 'rna-NM_001178205.1'. Created transcript 'rna-NM_001178205.1' and gene 'GENE_exon-NM_001178205.1-1' for NC_001133.9	RefSeq	EXON	23999	27967	-
+	dbxref : GeneID:851236,GenBank:NM_001178205.1
+	end_range : 27968,.
+	gbkey : mRNA
+	gene : FLO9
+	id : exon-NM_001178205.1-1
+	locus_tag : YAL063C
+	parent : rna-NM_001178205.1
+	partial : true
+	product : flocculin FLO9
+	source : RefSeq
+	start_range : .,24000
+	transcript_id : NM_001178205.1
+	type : exon
+. File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 48	'NC_001133.9	RefSeq	exon	24000	27968	.	-	.	ID=exon-NM_001178205.1-1;Parent=rna-NM_001178205.1;Dbxref=GeneID:851236,GenBank:NM_001178205.1;end_range=27968,.;gbkey=mRNA;gene=FLO9;locus_tag=YAL063C;partial=true;product=flocculin FLO9;start_range=.,24000;transcript_id=NM_001178205.1'
+WARNING_TRANSCRIPT_NOT_FOUND: Cannot find transcript 'rna-NM_001178204.1'. Created transcript 'rna-NM_001178204.1' and gene 'GENE_exon-NM_001178204.1-1' for NC_001133.9	RefSeq	EXON	31566	32939	+
+	dbxref : GeneID:851237,GenBank:NM_001178204.1
+	end_range : 32940,.
+	gbkey : mRNA
+	gene : GDH3
+	id : exon-NM_001178204.1-1
+	locus_tag : YAL062W
+	parent : rna-NM_001178204.1
+	partial : true
+	product : glutamate dehydrogenase (NADP(+)) GDH3
+	source : RefSeq
+	start_range : .,31567
+	transcript_id : NM_001178204.1
+	type : exon
+. File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 53	'NC_001133.9	RefSeq	exon	31567	32940	.	+	.	ID=exon-NM_001178204.1-1;Parent=rna-NM_001178204.1;Dbxref=GeneID:851237,GenBank:NM_001178204.1;end_range=32940,.;gbkey=mRNA;gene=GDH3;locus_tag=YAL062W;partial=true;product=glutamate dehydrogenase (NADP(+)) GDH3;start_range=.,31567;transcript_id=NM_001178204.1'
+WARNING_TRANSCRIPT_NOT_FOUND: Cannot find transcript 'rna-NM_001178203.1'. Created transcript 'rna-NM_001178203.1' and gene 'GENE_exon-NM_001178203.1-1' for NC_001133.9	RefSeq	EXON	33447	34700	+
+	dbxref : GeneID:851238,GenBank:NM_001178203.1
+	end_range : 34701,.
+	gbkey : mRNA
+	gene : BDH2
+	id : exon-NM_001178203.1-1
+	locus_tag : YAL061W
+	parent : rna-NM_001178203.1
+	partial : true
+	product : putative dehydrogenase BDH2
+	source : RefSeq
+	start_range : .,33448
+	transcript_id : NM_001178203.1
+	type : exon
+. File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 57	'NC_001133.9	RefSeq	exon	33448	34701	.	+	.	ID=exon-NM_001178203.1-1;Parent=rna-NM_001178203.1;Dbxref=GeneID:851238,GenBank:NM_001178203.1;end_range=34701,.;gbkey=mRNA;gene=BDH2;locus_tag=YAL061W;partial=true;product=putative dehydrogenase BDH2;start_range=.,33448;transcript_id=NM_001178203.1'
+WARNING_TRANSCRIPT_NOT_FOUND: Cannot find transcript 'rna-NM_001178202.2'. Created transcript 'rna-NM_001178202.2' and gene 'GENE_exon-NM_001178202.2-1' for NC_001133.9	RefSeq	EXON	35154	36302	+
+	dbxref : GeneID:851239,GenBank:NM_001178202.2
+	end_range : 36303,.
+	gbkey : mRNA
+	gene : BDH1
+	id : exon-NM_001178202.2-1
+	locus_tag : YAL060W
+	parent : rna-NM_001178202.2
+	partial : true
+	product : (R%2CR)-butanediol dehydrogenase
+	source : RefSeq
+	start_range : .,35155
+	transcript_id : NM_001178202.2
+	type : exon
+. File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 61	'NC_001133.9	RefSeq	exon	35155	36303	.	+	.	ID=exon-NM_001178202.2-1;Parent=rna-NM_001178202.2;Dbxref=GeneID:851239,GenBank:NM_001178202.2;end_range=36303,.;gbkey=mRNA;gene=BDH1;locus_tag=YAL060W;partial=true;product=(R%2CR)-butanediol dehydrogenase;start_range=.,35155;transcript_id=NM_001178202.2'
+WARNING_TRANSCRIPT_NOT_FOUND: Cannot find transcript 'rna-NM_001178201.2'. Created transcript 'rna-NM_001178201.2' and gene 'GENE_exon-NM_001178201.2-1' for NC_001133.9	RefSeq	EXON	36508	37146	+
+	dbxref : GeneID:851240,GenBank:NM_001178201.2
+	end_range : 37147,.
+	gbkey : mRNA
+	gene : ECM1
+	id : exon-NM_001178201.2-1
+	locus_tag : YAL059W
+	parent : rna-NM_001178201.2
+	partial : true
+	product : Ecm1p
+	source : RefSeq
+	start_range : .,36509
+	transcript_id : NM_001178201.2
+	type : exon
+. File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 65	'NC_001133.9	RefSeq	exon	36509	37147	.	+	.	ID=exon-NM_001178201.2-1;Parent=rna-NM_001178201.2;Dbxref=GeneID:851240,GenBank:NM_001178201.2;end_range=37147,.;gbkey=mRNA;gene=ECM1;locus_tag=YAL059W;partial=true;product=Ecm1p;start_range=.,36509;transcript_id=NM_001178201.2'
+WARNING_TRANSCRIPT_NOT_FOUND: Cannot find transcript 'rna-NM_001178200.1'. Created transcript 'rna-NM_001178200.1' and gene 'GENE_exon-NM_001178200.1-1' for NC_001133.9	RefSeq	EXON	37463	38971	+
+	dbxref : GeneID:851241,GenBank:NM_001178200.1
+	end_range : 38972,.
+	gbkey : mRNA
+	gene : CNE1
+	id : exon-NM_001178200.1-1
+	locus_tag : YAL058W
+	parent : rna-NM_001178200.1
+	partial : true
+	product : calnexin
+	source : RefSeq
+	start_range : .,37464
+	transcript_id : NM_001178200.1
+	type : exon
+. File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 69	'NC_001133.9	RefSeq	exon	37464	38972	.	+	.	ID=exon-NM_001178200.1-1;Parent=rna-NM_001178200.1;Dbxref=GeneID:851241,GenBank:NM_001178200.1;end_range=38972,.;gbkey=mRNA;gene=CNE1;locus_tag=YAL058W;partial=true;product=calnexin;start_range=.,37464;transcript_id=NM_001178200.1'
+WARNING_TRANSCRIPT_NOT_FOUND: Cannot find transcript 'rna-NM_001178199.2'. Created transcript 'rna-NM_001178199.2' and gene 'GENE_exon-NM_001178199.2-1' for NC_001133.9	RefSeq	EXON	39258	41900	+
+	dbxref : GeneID:851243,GenBank:NM_001178199.2
+	end_range : 41901,.
+	gbkey : mRNA
+	gene : GPB2
+	id : exon-NM_001178199.2-1
+	locus_tag : YAL056W
+	parent : rna-NM_001178199.2
+	partial : true
+	product : Gpb2p
+	source : RefSeq
+	start_range : .,39259
+	transcript_id : NM_001178199.2
+	type : exon
+. File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 73	'NC_001133.9	RefSeq	exon	39259	41901	.	+	.	ID=exon-NM_001178199.2-1;Parent=rna-NM_001178199.2;Dbxref=GeneID:851243,GenBank:NM_001178199.2;end_range=41901,.;gbkey=mRNA;gene=GPB2;locus_tag=YAL056W;partial=true;product=Gpb2p;start_range=.,39259;transcript_id=NM_001178199.2'
+WARNING_TRANSCRIPT_NOT_FOUND: Cannot find transcript 'rna-NM_001178198.1'. Created transcript 'rna-NM_001178198.1' and gene 'GENE_exon-NM_001178198.1-1' for NC_001133.9	RefSeq	EXON	42176	42718	+
+	dbxref : GeneID:851244,GenBank:NM_001178198.1
+	end_range : 42719,.
+	gbkey : mRNA
+	gene : PEX22
+	id : exon-NM_001178198.1-1
+	locus_tag : YAL055W
+	parent : rna-NM_001178198.1
+	partial : true
+	product : ubiquitin-protein transferase activating protein PEX22
+	source : RefSeq
+	start_range : .,42177
+	transcript_id : NM_001178198.1
+	type : exon
+. File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 78	'NC_001133.9	RefSeq	exon	42177	42719	.	+	.	ID=exon-NM_001178198.1-1;Parent=rna-NM_001178198.1;Dbxref=GeneID:851244,GenBank:NM_001178198.1;end_range=42719,.;gbkey=mRNA;gene=PEX22;locus_tag=YAL055W;partial=true;product=ubiquitin-protein transferase activating protein PEX22;start_range=.,42177;transcript_id=NM_001178198.1'
+WARNING_TRANSCRIPT_NOT_FOUND: Cannot find transcript 'rna-NM_001178197.1'. Created transcript 'rna-NM_001178197.1' and gene 'GENE_exon-NM_001178197.1-1' for NC_001133.9	RefSeq	EXON	42880	45021	-
+	dbxref : GeneID:851245,GenBank:NM_001178197.1
+	end_range : 45022,.
+	gbkey : mRNA
+	gene : ACS1
+	id : exon-NM_001178197.1-1
+	locus_tag : YAL054C
+	parent : rna-NM_001178197.1
+	partial : true
+	product : acetate--CoA ligase 1
+	source : RefSeq
+	start_range : .,42881
+	transcript_id : NM_001178197.1
+	type : exon
+. File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 82	'NC_001133.9	RefSeq	exon	42881	45022	.	-	.	ID=exon-NM_001178197.1-1;Parent=rna-NM_001178197.1;Dbxref=GeneID:851245,GenBank:NM_001178197.1;end_range=45022,.;gbkey=mRNA;gene=ACS1;locus_tag=YAL054C;partial=true;product=acetate--CoA ligase 1;start_range=.,42881;transcript_id=NM_001178197.1'
+WARNING_TRANSCRIPT_NOT_FOUND: Cannot find transcript 'rna-NM_001178196.2'. Created transcript 'rna-NM_001178196.2' and gene 'GENE_exon-NM_001178196.2-1' for NC_001133.9	RefSeq	EXON	45898	48249	+
+	dbxref : GeneID:851246,GenBank:NM_001178196.2
+	end_range : 48250,.
+	gbkey : mRNA
+	gene : FLC2
+	id : exon-NM_001178196.2-1
+	locus_tag : YAL053W
+	parent : rna-NM_001178196.2
+	partial : true
+	product : flavin adenine dinucleotide transporter FLC2
+	source : RefSeq
+	start_range : .,45899
+	transcript_id : NM_001178196.2
+	type : exon
+. File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 86	'NC_001133.9	RefSeq	exon	45899	48250	.	+	.	ID=exon-NM_001178196.2-1;Parent=rna-NM_001178196.2;Dbxref=GeneID:851246,GenBank:NM_001178196.2;end_range=48250,.;gbkey=mRNA;gene=FLC2;locus_tag=YAL053W;partial=true;product=flavin adenine dinucleotide transporter FLC2;start_range=.,45899;transcript_id=NM_001178196.2'
+WARNING_TRANSCRIPT_NOT_FOUND: Cannot find transcript 'rna-NM_001178195.2'. Created transcript 'rna-NM_001178195.2' and gene 'GENE_exon-NM_001178195.2-1' for NC_001133.9	RefSeq	EXON	48563	51706	+
+	dbxref : GeneID:851247,GenBank:NM_001178195.2
+	end_range : 51707,.
+	gbkey : mRNA
+	gene : OAF1
+	id : exon-NM_001178195.2-1
+	locus_tag : YAL051W
+	parent : rna-NM_001178195.2
+	partial : true
+	product : oleate-activated transcription factor OAF1
+	source : RefSeq
+	start_range : .,48564
+	transcript_id : NM_001178195.2
+	type : exon
+. File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 90	'NC_001133.9	RefSeq	exon	48564	51707	.	+	.	ID=exon-NM_001178195.2-1;Parent=rna-NM_001178195.2;Dbxref=GeneID:851247,GenBank:NM_001178195.2;end_range=51707,.;gbkey=mRNA;gene=OAF1;locus_tag=YAL051W;partial=true;product=oleate-activated transcription factor OAF1;start_range=.,48564;transcript_id=NM_001178195.2'
+WARNING_TRANSCRIPT_NOT_FOUND: Cannot find transcript 'rna-NM_001178194.1'. Created transcript 'rna-NM_001178194.1' and gene 'GENE_exon-NM_001178194.1-1' for NC_001133.9	RefSeq	EXON	51854	52594	-
+	dbxref : GeneID:851248,GenBank:NM_001178194.1
+	end_range : 52595,.
+	gbkey : mRNA
+	gene : AIM2
+	id : exon-NM_001178194.1-1
+	locus_tag : YAL049C
+	parent : rna-NM_001178194.1
+	partial : true
+	product : protein AIM2
+	source : RefSeq
+	start_range : .,51855
+	transcript_id : NM_001178194.1
+	type : exon
+. File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 94	'NC_001133.9	RefSeq	exon	51855	52595	.	-	.	ID=exon-NM_001178194.1-1;Parent=rna-NM_001178194.1;Dbxref=GeneID:851248,GenBank:NM_001178194.1;end_range=52595,.;gbkey=mRNA;gene=AIM2;locus_tag=YAL049C;partial=true;product=protein AIM2;start_range=.,51855;transcript_id=NM_001178194.1'
+WARNING_TRANSCRIPT_NOT_FOUND: Cannot find transcript 'rna-NM_001178193.1'. Created transcript 'rna-NM_001178193.1' and gene 'GENE_exon-NM_001178193.1-1' for NC_001133.9	RefSeq	EXON	52800	54788	-
+	dbxref : GeneID:851249,GenBank:NM_001178193.1
+	end_range : 54789,.
+	gbkey : mRNA
+	gene : GEM1
+	id : exon-NM_001178193.1-1
+	locus_tag : YAL048C
+	parent : rna-NM_001178193.1
+	partial : true
+	product : ERMES complex Ca(2+)-binding regulatory GTPase GEM1
+	source : RefSeq
+	start_range : .,52801
+	transcript_id : NM_001178193.1
+	type : exon
+. File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 98	'NC_001133.9	RefSeq	exon	52801	54789	.	-	.	ID=exon-NM_001178193.1-1;Parent=rna-NM_001178193.1;Dbxref=GeneID:851249,GenBank:NM_001178193.1;end_range=54789,.;gbkey=mRNA;gene=GEM1;locus_tag=YAL048C;partial=true;product=ERMES complex Ca(2+)-binding regulatory GTPase GEM1;start_range=.,52801;transcript_id=NM_001178193.1'
+WARNING_TRANSCRIPT_NOT_FOUND: Cannot find transcript 'rna-NM_001178192.2'. Created transcript 'rna-NM_001178192.2' and gene 'GENE_exon-NM_001178192.2-1' for NC_001133.9	RefSeq	EXON	54988	56856	-
+	dbxref : GeneID:851250,GenBank:NM_001178192.2
+	end_range : 56857,.
+	gbkey : mRNA
+	gene : SPC72
+	id : exon-NM_001178192.2-1
+	locus_tag : YAL047C
+	parent : rna-NM_001178192.2
+	partial : true
+	product : gamma-tubulin complex subunit SPC72
+	source : RefSeq
+	start_range : .,54989
+	transcript_id : NM_001178192.2
+	type : exon
+. File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 102	'NC_001133.9	RefSeq	exon	54989	56857	.	-	.	ID=exon-NM_001178192.2-1;Parent=rna-NM_001178192.2;Dbxref=GeneID:851250,GenBank:NM_001178192.2;end_range=56857,.;gbkey=mRNA;gene=SPC72;locus_tag=YAL047C;partial=true;product=gamma-tubulin complex subunit SPC72;start_range=.,54989;transcript_id=NM_001178192.2'
+WARNING_TRANSCRIPT_NOT_FOUND: Cannot find transcript 'rna-NM_001178191.1'. Created transcript 'rna-NM_001178191.1' and gene 'GENE_exon-NM_001178191.1-1' for NC_001133.9	RefSeq	EXON	57028	57384	-
+	dbxref : GeneID:851251,GenBank:NM_001178191.1
+	end_range : 57385,.
+	gbkey : mRNA
+	gene : BOL3
+	id : exon-NM_001178191.1-1
+	locus_tag : YAL046C
+	parent : rna-NM_001178191.1
+	partial : true
+	product : Bol3p
+	source : RefSeq
+	start_range : .,57029
+	transcript_id : NM_001178191.1
+	type : exon
+. File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 106	'NC_001133.9	RefSeq	exon	57029	57385	.	-	.	ID=exon-NM_001178191.1-1;Parent=rna-NM_001178191.1;Dbxref=GeneID:851251,GenBank:NM_001178191.1;end_range=57385,.;gbkey=mRNA;gene=BOL3;locus_tag=YAL046C;partial=true;product=Bol3p;start_range=.,57029;transcript_id=NM_001178191.1'
+WARNING_TRANSCRIPT_NOT_FOUND: Cannot find transcript 'rna-NM_001184453.1'. Created transcript 'rna-NM_001184453.1' and gene 'GENE_exon-NM_001184453.1-1' for NC_001133.9	RefSeq	EXON	57517	57849	+
+	dbxref : GeneID:851252,GenBank:NM_001184453.1
+	end_range : 57850,.
+	gbkey : mRNA
+	gene : BOL1
+	id : exon-NM_001184453.1-1
+	locus_tag : YAL044W-A
+	parent : rna-NM_001184453.1
+	partial : true
+	product : Bol1p
+	source : RefSeq
+	start_range : .,57518
+	transcript_id : NM_001184453.1
+	type : exon
+. File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 110	'NC_001133.9	RefSeq	exon	57518	57850	.	+	.	ID=exon-NM_001184453.1-1;Parent=rna-NM_001184453.1;Dbxref=GeneID:851252,GenBank:NM_001184453.1;end_range=57850,.;gbkey=mRNA;gene=BOL1;locus_tag=YAL044W-A;partial=true;product=Bol1p;start_range=.,57518;transcript_id=NM_001184453.1'
+WARNING_TRANSCRIPT_NOT_FOUND: Cannot find transcript 'rna-NM_001178189.1'. Created transcript 'rna-NM_001178189.1' and gene 'GENE_exon-NM_001178189.1-1' for NC_001133.9	RefSeq	EXON	57949	58461	-
+	dbxref : GeneID:851254,GenBank:NM_001178189.1
+	end_range : 58462,.
+	gbkey : mRNA
+	gene : GCV3
+	id : exon-NM_001178189.1-1
+	locus_tag : YAL044C
+	parent : rna-NM_001178189.1
+	partial : true
+	product : glycine decarboxylase subunit H
+	source : RefSeq
+	start_range : .,57950
+	transcript_id : NM_001178189.1
+	type : exon
+. File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 114	'NC_001133.9	RefSeq	exon	57950	58462	.	-	.	ID=exon-NM_001178189.1-1;Parent=rna-NM_001178189.1;Dbxref=GeneID:851254,GenBank:NM_001178189.1;end_range=58462,.;gbkey=mRNA;gene=GCV3;locus_tag=YAL044C;partial=true;product=glycine decarboxylase subunit H;start_range=.,57950;transcript_id=NM_001178189.1'
+WARNING_TRANSCRIPT_NOT_FOUND: Cannot find transcript 'rna-NM_001178188.1'. Created transcript 'rna-NM_001178188.1' and gene 'GENE_exon-NM_001178188.1-1' for NC_001133.9	RefSeq	EXON	58694	61051	-
+	dbxref : GeneID:851255,GenBank:NM_001178188.1
+	end_range : 61052,.
+	gbkey : mRNA
+	gene : PTA1
+	id : exon-NM_001178188.1-1
+	locus_tag : YAL043C
+	parent : rna-NM_001178188.1
+	partial : true
+	product : RNA-processing protein PTA1
+	source : RefSeq
+	start_range : .,58695
+	transcript_id : NM_001178188.1
+	type : exon
+. File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 118	'NC_001133.9	RefSeq	exon	58695	61052	.	-	.	ID=exon-NM_001178188.1-1;Parent=rna-NM_001178188.1;Dbxref=GeneID:851255,GenBank:NM_001178188.1;end_range=61052,.;gbkey=mRNA;gene=PTA1;locus_tag=YAL043C;partial=true;product=RNA-processing protein PTA1;start_range=.,58695;transcript_id=NM_001178188.1'
+WARNING_TRANSCRIPT_NOT_FOUND: Too many 'WARNING_TRANSCRIPT_NOT_FOUND' warnings, no further warnings will be shown.
+................WARNING_GENE_NOT_FOUND: Gene 'null' (NC_001133.9:218140-219145) does not include 'gene-YCL075W' (NC_001135.5:2126-2566). Created new gene 'null.2' (NC_001135.5:2126-2566). File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 2288	'NC_001135.5	RefSeq	pseudogene	2126	2566	.	+	.	ID=gene-YCL075W;Dbxref=GeneID:850287,SGD:S000000580;Name=YCL075W;Note=Pseudogene: encodes fragment of Ty Pol protein;experiment=EXISTENCE:direct assay:GO:0000943 retrotransposon nucleocapsid [PMID:9582191],EXISTENCE:direct assay:GO:0003723 RNA binding [PMID:9582191],EXISTENCE:direct assay:GO:0003887 DNA-directed DNA polymerase activity [PMID:9582191],EXISTENCE:direct assay:GO:0003964 RNA-directed DNA polymerase activity [PMID:9582191],EXISTENCE:direct assay:GO:0004540 RNA nuclease activity [PMID:9582191],EXISTENCE:direct assay:GO:0008233 peptidase activity [PMID:9582191],EXISTENCE:direct assay:GO:0032197 retrotransposition [PMID:9582191];gbkey=Gene;gene_biotype=pseudogene;locus_tag=YCL075W;pseudo=true'
+WARNING_GENE_NOT_FOUND: Gene 'null' (NC_001133.9:218140-219145) does not include 'gene-YCL074W' (NC_001135.5:2824-3750). Created new gene 'null.3' (NC_001135.5:2824-3750). File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 2291	'NC_001135.5	RefSeq	pseudogene	2824	3750	.	+	.	ID=gene-YCL074W;Dbxref=GeneID:850288,SGD:S000000579;Name=YCL074W;Note=Pseudogene: encodes fragment of Ty Pol protein;gbkey=Gene;gene_biotype=pseudogene;locus_tag=YCL074W;pseudo=true'
+........................................................................WARNING_GENE_NOT_FOUND: Gene 'null' (NC_001133.9:218140-219145) does not include 'gene-YIL175W' (NC_001141.2:9183-9500). Created new gene 'null.4' (NC_001141.2:9183-9500). File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 12172	'NC_001141.2	RefSeq	pseudogene	9183	9500	.	+	.	ID=gene-YIL175W;Dbxref=GeneID:854632,SGD:S000001437;Name=YIL175W;Note=hypothetical protein%3B classified as pseudogene because there is no ATG at the beginning of this ORF;gbkey=Gene;gene_biotype=pseudogene;locus_tag=YIL175W;pseudo=true'
+WARNING_GENE_NOT_FOUND: Gene 'null' (NC_001133.9:218140-219145) does not include 'gene-YIL174W' (NC_001141.2:9469-9696). Created new gene 'null.5' (NC_001141.2:9469-9696). File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 12175	'NC_001141.2	RefSeq	pseudogene	9469	9696	.	+	.	ID=gene-YIL174W;Dbxref=GeneID:854633,SGD:S000001436;Name=YIL174W;Note=hypothetical protein;gbkey=Gene;gene_biotype=pseudogene;locus_tag=YIL174W;pseudo=true'
+WARNING_GENE_NOT_FOUND: Gene 'null' (NC_001133.9:218140-219145) does not include 'gene-YIL171W' (NC_001141.2:19515-19844). Created new gene 'null.6' (NC_001141.2:19515-19844). File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 12187	'NC_001141.2	RefSeq	pseudogene	19515	19844	.	+	.	ID=gene-YIL171W;Dbxref=GeneID:2827704,SGD:S000001433;Name=YIL171W;Note=Possible pseudogene in strain S288C%3B YIL171W and the adjacent ORF%2C YIL170W/HXT12%2C together encode a non-functional member of the hexose transporter family;gbkey=Gene;gene_biotype=pseudogene;gene_synonym=HXT12;locus_tag=YIL171W;pseudo=true'
+.......WARNING_GENE_NOT_FOUND: Gene 'null' (NC_001133.9:218140-219145) does not include 'gene-YIR043C' (NC_001141.2:437043-438179). Created new gene 'null.7' (NC_001141.2:437043-438179). File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 13128	'NC_001141.2	RefSeq	pseudogene	437043	438179	.	-	.	ID=gene-YIR043C;Dbxref=GeneID:854861;Name=YIR043C;gbkey=Gene;gene_biotype=pseudogene;gene_synonym=YIR044C;locus_tag=YIR043C;pseudo=true'
+.....
+		10000	..................WARNING_GENE_NOT_FOUND: Gene 'null' (NC_001133.9:218140-219145) does not include 'gene-YLL017W' (NC_001144.5:112234-112545). Created new gene 'null.8' (NC_001144.5:112234-112545). File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 16387	'NC_001144.5	RefSeq	pseudogene	112234	112545	.	+	.	ID=gene-YLL017W;Dbxref=GeneID:2827706,SGD:S000003940;Name=YLL017W;Note=Non-essential Ras guanine nucleotide exchange factor (GEF)%3B localized to the membrane%3B expressed in poor nutrient conditions and on nonfermentable carbon sources%3B contains a stop codon in S288C%2C full-length gene includes YLL016W%3B SDC25 has a paralog%2C CDC25%2C that arose from the whole genome duplication;gbkey=Gene;gene_biotype=pseudogene;gene_synonym=SDC25;locus_tag=YLL017W;pseudo=true'
+.............................................WARNING_GENE_NOT_FOUND: Gene 'null' (NC_001133.9:218140-219145) does not include 'gene-YOL153C' (NC_001147.6:36822-38567). Created new gene 'null.9' (NC_001147.6:36822-38567). File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 22520	'NC_001147.6	RefSeq	pseudogene	36822	38567	.	-	.	ID=gene-YOL153C;Dbxref=GeneID:854012;Name=YOL153C;gbkey=Gene;gene_biotype=pseudogene;locus_tag=YOL153C;pseudo=true'
+..................WARNING_GENE_NOT_FOUND: Gene 'null' (NC_001133.9:218140-219145) does not include 'gene-YPL276W' (NC_001148.4:17948-18385). Created new gene 'null.10' (NC_001148.4:17948-18385). File '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/genes.gff' line 24863	'NC_001148.4	RefSeq	pseudogene	17948	18385	.	+	.	ID=gene-YPL276W;Dbxref=GeneID:2827705,SGD:S000006197;Name=YPL276W;Note=NAD(+)-dependent formate dehydrogenase%3B may protect cells from exogenous formate%3B YPL275W and YPL276W comprise a continuous open reading frame in some S. cerevisiae strains but not in the genomic reference strain S288C;gbkey=Gene;gene_biotype=pseudogene;gene_synonym=FDH2;locus_tag=YPL276W;pseudo=true'
+................00:00:00 
+	Total: 19795 markers added.
+00:00:00 Create exons from CDS (if needed): 
+00:00:00 Exons created for 0 transcripts.
+00:00:00 Deleting redundant exons (if needed): 
+00:00:00 	Total transcripts with deleted exons: 0
+00:00:00 Collapsing zero length introns (if needed): 
+00:00:00 	Total collapsed transcripts: 0
+00:00:00 	Reading sequences   :
+00:00:00 	FASTA file: '/Users/sudhasrawantika/tools/snpEff/data/genomes/yeast_R64_RefSeq.fa' not found.
+00:00:00 	Reading FASTA file: '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/sequences.fa'
+00:00:00 		Reading sequence 'NC_001133.9', length: 230218
+00:00:00 		Adding genomic sequences to genes: 
+00:00:00 	Done (99 sequences added).
+00:00:00 		Adding genomic sequences to exons: 
+00:00:00 	Done (106 sequences added, 0 ignored).
+00:00:00 		Reading sequence 'NC_001134.8', length: 813184
+00:00:00 		Adding genomic sequences to genes: 
+00:00:00 	Done (424 sequences added).
+00:00:00 		Adding genomic sequences to exons: 
+00:00:00 	Done (463 sequences added, 0 ignored).
+00:00:00 		Reading sequence 'NC_001135.5', length: 316620
+00:00:00 		Adding genomic sequences to genes: 
+00:00:00 	Done (177 sequences added).
+00:00:00 		Adding genomic sequences to exons: 
+00:00:00 	Done (195 sequences added, 0 ignored).
+00:00:00 		Reading sequence 'NC_001136.10', length: 1531933
+00:00:00 		Adding genomic sequences to genes: 
+00:00:00 	Done (786 sequences added).
+00:00:00 		Adding genomic sequences to exons: 
+00:00:00 	Done (839 sequences added, 0 ignored).
+00:00:00 		Reading sequence 'NC_001137.3', length: 576874
+00:00:00 		Adding genomic sequences to genes: 
+00:00:00 	Done (307 sequences added).
+00:00:00 		Adding genomic sequences to exons: 
+00:00:00 	Done (333 sequences added, 0 ignored).
+00:00:00 		Reading sequence 'NC_001138.5', length: 270161
+00:00:00 		Adding genomic sequences to genes: 
+00:00:00 	Done (140 sequences added).
+00:00:00 		Adding genomic sequences to exons: 
+00:00:00 	Done (156 sequences added, 0 ignored).
+00:00:00 		Reading sequence 'NC_001139.9', length: 1090940
+00:00:00 		Adding genomic sequences to genes: 
+00:00:00 	Done (571 sequences added).
+00:00:00 		Adding genomic sequences to exons: 
+00:00:00 	Done (620 sequences added, 0 ignored).
+00:00:00 		Reading sequence 'NC_001140.6', length: 562643
+00:00:00 		Adding genomic sequences to genes: 
+00:00:00 	Done (300 sequences added).
+00:00:00 		Adding genomic sequences to exons: 
+00:00:00 	Done (331 sequences added, 0 ignored).
+00:00:00 		Reading sequence 'NC_001141.2', length: 439888
+00:00:00 		Adding genomic sequences to genes: 
+00:00:00 	Done (228 sequences added).
+00:00:00 		Adding genomic sequences to exons: 
+00:00:00 	Done (244 sequences added, 0 ignored).
+00:00:00 		Reading sequence 'NC_001142.9', length: 745751
+00:00:00 		Adding genomic sequences to genes: 
+00:00:00 	Done (383 sequences added).
+00:00:00 		Adding genomic sequences to exons: 
+00:00:00 	Done (414 sequences added, 0 ignored).
+00:00:00 		Reading sequence 'NC_001143.9', length: 666816
+00:00:00 		Adding genomic sequences to genes: 
+00:00:00 	Done (337 sequences added).
+00:00:00 		Adding genomic sequences to exons: 
+00:00:00 	Done (355 sequences added, 0 ignored).
+00:00:00 		Reading sequence 'NC_001144.5', length: 1078177
+00:00:00 		Adding genomic sequences to genes: 
+00:00:00 	Done (541 sequences added).
+00:00:00 		Adding genomic sequences to exons: 
+00:00:00 	Done (605 sequences added, 0 ignored).
+00:00:00 		Reading sequence 'NC_001145.3', length: 924431
+00:00:01 		Adding genomic sequences to genes: 
+00:00:01 	Done (496 sequences added).
+00:00:01 		Adding genomic sequences to exons: 
+00:00:01 	Done (543 sequences added, 0 ignored).
+00:00:01 		Reading sequence 'NC_001146.8', length: 784333
+00:00:01 		Adding genomic sequences to genes: 
+00:00:01 	Done (412 sequences added).
+00:00:01 		Adding genomic sequences to exons: 
+00:00:01 	Done (443 sequences added, 0 ignored).
+00:00:01 		Reading sequence 'NC_001147.6', length: 1091291
+00:00:01 		Adding genomic sequences to genes: 
+00:00:01 	Done (570 sequences added).
+00:00:01 		Adding genomic sequences to exons: 
+00:00:01 	Done (595 sequences added, 0 ignored).
+00:00:01 		Reading sequence 'NC_001148.4', length: 948066
+00:00:01 		Adding genomic sequences to genes: 
+00:00:01 	Done (485 sequences added).
+00:00:01 		Adding genomic sequences to exons: 
+00:00:01 	Done (530 sequences added, 0 ignored).
+00:00:01 		Reading sequence 'NC_001224.1', length: 85779
+00:00:01 		Adding genomic sequences to genes: 
+00:00:01 	Done (35 sequences added).
+00:00:01 		Adding genomic sequences to exons: 
+00:00:01 	Done (80 sequences added, 0 ignored).
+00:00:01 	Total: 6852 sequences added, 0 sequences ignored.
+00:00:01 Finishing up genome
+00:00:01 Adjusting transcripts: 
+..............................00:00:01 Adjusting genes: 
+WARNING_GENE_COORDINATES: Gene 'GENE_exon-NM_001184522.3-1' (name:'exon-NM_001184522.3-1'), adjusting end coordinate from 625900 to 626204
+WARNING_GENE_COORDINATES: Gene 'GENE_exon-NM_001179271.1-1' (name:'exon-NM_001179271.1-1'), adjusting start coordinate from 382747 to 381989
+WARNING_GENE_COORDINATES: Gene 'GENE_exon-NM_001181426.1-1' (name:'exon-NM_001181426.1-1'), adjusting end coordinate from 107830 to 108121
+WARNING_GENE_COORDINATES: Gene 'GENE_exon-NM_001182072.1-1' (name:'exon-NM_001182072.1-1'), adjusting end coordinate from 522668 to 523287
+WARNING_GENE_COORDINATES: Gene 'GENE_exon-NM_001180758.1-1' (name:'exon-NM_001180758.1-1'), adjusting end coordinate from 1359968 to 1360797
+WARNING_GENE_COORDINATES: Gene 'GENE_exon-NM_001181163.1-1' (name:'exon-NM_001181163.1-1'), adjusting end coordinate from 555829 to 556671
+WARNING_GENE_COORDINATES: Gene 'GENE_exon-NM_001181737.1-1' (name:'exon-NM_001181737.1-1'), adjusting end coordinate from 580346 to 581238
+.WARNING_GENE_COORDINATES: Gene 'GENE_exon-NM_001179253.1-1' (name:'exon-NM_001179253.1-1'), adjusting end coordinate from 354863 to 356080
+WARNING_GENE_COORDINATES: Gene 'GENE_exon-NM_001183103.1-1' (name:'exon-NM_001183103.1-1'), adjusting start coordinate from 145254 to 144279
+WARNING_GENE_COORDINATES: Gene 'GENE_exon-NM_001182616.1-1' (name:'exon-NM_001182616.1-1'), adjusting start coordinate from 500151 to 499455
+WARNING_GENE_COORDINATES: Gene 'GENE_exon-NM_001182634.1-1' (name:'exon-NM_001182634.1-1'), adjusting end coordinate from 537447 to 537608
+WARNING_GENE_COORDINATES: Gene 'GENE_exon-NM_001180952.1-1' (name:'exon-NM_001180952.1-1'), adjusting start coordinate from 346893 to 346405
+WARNING_GENE_COORDINATES: Gene 'GENE_exon-NM_001182383.1-1' (name:'exon-NM_001182383.1-1'), adjusting start coordinate from 225338 to 224405
+WARNING_GENE_COORDINATES: Gene 'GENE_exon-NM_001182453.1-1' (name:'exon-NM_001182453.1-1'), adjusting end coordinate from 82289 to 82848
+WARNING_GENE_COORDINATES: Gene 'GENE_exon-NM_001179130.1-1' (name:'exon-NM_001179130.1-1'), adjusting start coordinate from 2670 to 444
+WARNING_GENE_COORDINATES: Gene 'GENE_exon-NM_001180189.1-1' (name:'exon-NM_001180189.1-1'), adjusting end coordinate from 230018 to 230526
+WARNING_GENE_COORDINATES: Gene 'GENE_exon-NM_001183989.1-1' (name:'exon-NM_001183989.1-1'), adjusting end coordinate from 218645 to 220087
+WARNING_GENE_COORDINATES: Gene 'GENE_exon-NM_001184510.3-1' (name:'exon-NM_001184510.3-1'), adjusting start coordinate from 727011 to 726617
+WARNING_GENE_COORDINATES: Gene 'GENE_exon-NM_001178280.1-1' (name:'exon-NM_001178280.1-1'), adjusting start coordinate from 142846 to 142111
+.WARNING_GENE_COORDINATES: Gene 'GENE_exon-NM_001178467.1-1' (name:'exon-NM_001178467.1-1'), adjusting end coordinate from 479344 to 480322
+WARNING_GENE_COORDINATES: Gene 'GENE_exon-NM_001184195.1-1' (name:'exon-NM_001184195.1-1'), adjusting start coordinate from 729481 to 728946
+WARNING_GENE_COORDINATES: Gene 'GENE_exon-NM_001179423.1-1' (name:'exon-NM_001179423.1-1'), adjusting start coordinate from 225899 to 222936
+WARNING_GENE_COORDINATES: Gene 'GENE_exon-NM_001179522.1-1' (name:'exon-NM_001179522.1-1'), adjusting start coordinate from 4986 to 482
+WARNING_GENE_COORDINATES: Gene 'GENE_exon-NM_001180142.1-1' (name:'exon-NM_001180142.1-1'), adjusting start coordinate from 307765 to 306925
+WARNING_GENE_COORDINATES: Gene 'GENE_exon-NM_001180400.3-1' (name:'exon-NM_001180400.3-1'), adjusting end coordinate from 629904 to 630604
+WARNING_GENE_COORDINATES: Gene 'GENE_exon-NM_001180857.3-1' (name:'exon-NM_001180857.3-1'), adjusting start coordinate from 166874 to 166236
+WARNING_GENE_COORDINATES: Too many 'WARNING_GENE_COORDINATES' warnings, no further warnings will be shown.
+...............................00:00:01 Adjusting chromosomes lengths: 
+00:00:01 Ranking exons: 
+................................................................00:00:01 Create UTRs from CDS (if needed): 
+00:00:01 Correcting exons based on frame information.
+	
+00:00:01 
+00:00:01 Remove empty chromosomes: 
+00:00:01 Marking as 'coding' from CDS information: 
+00:00:01 Done: 6002 transcripts marked
+00:00:01 
+00:00:01 #-----------------------------------------------
+# Genome name                : 'Saccharomyces cerevisiae R64 RefSeq'
+# Genome version             : 'yeast_R64_RefSeq'
+# Genome ID                  : 'yeast_R64_RefSeq[0]'
+# Has protein coding info    : true
+# Has Tr. Support Level info : true
+# Genes                      : 12633
+# Protein coding genes       : 12340
+#-----------------------------------------------
+# Transcripts                : 12623
+# Avg. transcripts per gene  : 1.00
+# TSL transcripts            : 0
+#-----------------------------------------------
+# Checked transcripts        : 
+#               AA sequences :      0 ( 0.00% )
+#              DNA sequences :      0 ( 0.00% )
+#-----------------------------------------------
+# Protein coding transcripts : 12340
+#              Length errors :    226 ( 1.83% )
+#  STOP codons in CDS errors :    162 ( 1.31% )
+#         START codon errors :   6303 ( 51.08% )
+#        STOP codon warnings :   6122 ( 49.61% )
+#              UTR sequences :      0 ( 0.00% )
+#               Total Errors :   6369 ( 51.61% )
+# WARNING                    : No protein coding transcript has UTR
+#-----------------------------------------------
+# Cds                        : 6386
+# Exons                      : 6852
+# Exons with sequence        : 6852
+# Exons without sequence     : 0
+# Avg. exons per transcript  : 0.54
+# WARNING                    : No mitochondrion chromosome found
+#-----------------------------------------------
+# Number of chromosomes      : 17
+# Chromosomes                : Format 'chromo_name size codon_table'
+#		'NC_001136.10'	1531933	Standard
+#		'NC_001147.6'	1091291	Standard
+#		'NC_001139.9'	1090940	Standard
+#		'NC_001144.5'	1078177	Standard
+#		'NC_001148.4'	948066	Standard
+#		'NC_001145.3'	924431	Standard
+#		'NC_001134.8'	813184	Standard
+#		'NC_001146.8'	784333	Standard
+#		'NC_001142.9'	745751	Standard
+#		'NC_001143.9'	666816	Standard
+#		'NC_001137.3'	576874	Standard
+#		'NC_001140.6'	562643	Standard
+#		'NC_001141.2'	439888	Standard
+#		'NC_001135.5'	316620	Standard
+#		'NC_001138.5'	270161	Standard
+#		'NC_001133.9'	230218	Standard
+#		'NC_001224.1'	85779	Standard
+#-----------------------------------------------
+
+00:00:01 Caracterizing exons by splicing (stage 1) : 
+	......
+00:00:01 Caracterizing exons by splicing (stage 2) : 
+	......00:00:01 done.
+00:00:01 [Optional] Rare amino acid annotations
+WARNING_FILE_NOT_FOUND: Rare Amino Acid analysis: Cannot read protein sequence file '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/protein.fa', nothing done.
+ERROR: CDS check file '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/cds.fa' not found.
+ERROR: Protein check file '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/protein.fa' not found.
+ERROR: Database check failed.
+00:00:01 Logging
+00:00:02 Checking for updates...
+00:00:04 Done.
