@@ -7,3 +7,4 @@ samtools 1.25
 SRA Toolkit: 3.4.1
 fasterq-dump: 3.4.1
 vdb-validate: 3.4.1
+Trimmomatic: 0.42

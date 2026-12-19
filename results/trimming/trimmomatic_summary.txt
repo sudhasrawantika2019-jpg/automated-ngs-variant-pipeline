@@ -1,0 +1,4 @@
+TrimmomaticPE: Started with arguments:
+ -threads 4 -phred33 data/raw/normalized/DRR977229_normalized_1.fastq data/raw/normalized/DRR977229_normalized_2.fastq data/trimmed/DRR977229_R1_paired.fastq.gz data/trimmed/DRR977229_R1_unpaired.fastq.gz data/trimmed/DRR977229_R2_paired.fastq.gz data/trimmed/DRR977229_R2_unpaired.fastq.gz LEADING:3 TRAILING:3 SLIDINGWINDOW:4:20 MINLEN:50
+Input Read Pairs: 4481382 Both Surviving: 4272633 (95.34%) Forward Only Surviving: 119521 (2.67%) Reverse Only Surviving: 47938 (1.07%) Dropped: 41290 (0.92%)
+TrimmomaticPE: Completed successfully

@@ -87,3 +87,50 @@ filtering or trimming is necessary.
 The cause and read-level prevalence of the
 tile-quality abnormalities remain unconfirmed.
 
+
+## Paired-End Quality Trimming
+
+Tool: Trimmomatic v0.42
+Dataset: DRR977229
+
+### Trimming Parameters
+
+- LEADING:3
+- TRAILING:3
+- SLIDINGWINDOW:4:20
+- MINLEN:50
+- Quality encoding: Phred+33
+- Threads: 4
+
+### Trimming Results
+
+| Category | Count | Percentage |
+|---|---:|---:|
+| Input read pairs | 4481382 | 100% |
+| Both surviving | 4272633 | 95.34% |
+| Forward only surviving | 119521 | 2.67% |
+| Reverse only surviving | 47938 | 1.07% |
+| Both dropped | 41290 | 0.92% |
+
+Total individual reads retained: 8712725
+Individual read retention: 97.21%
+
+### Interpretation
+
+The initial decision to retain untrimmed reads
+was revised to evaluate controlled quality trimming
+following the observed per-tile quality deficits.
+
+Trimmomatic successfully retained 95.34% of
+complete read pairs.
+
+Adapter clipping was not performed because
+both initial adapter-content assessments passed.
+
+Original normalized reads and surviving unpaired
+reads are preserved locally.
+
+Post-trimming FastQC will assess whether
+the preprocessing improved sequence quality
+and reduced the observed abnormalities.
+
