@@ -1,0 +1,278 @@
+# This file was produced by bcftools stats (1.25+htslib-1.25) and can be plotted using plot-vcfstats.
+# The command line was:	bcftools stats  results/variants/DRR977229_stringent_filtered.vcf.gz
+#
+# Definition of sets:
+# ID	[2]id	[3]tab-separated file names
+ID	0	results/variants/DRR977229_stringent_filtered.vcf.gz
+# SN, Summary numbers:
+#   number of records   .. number of data rows in the VCF
+#   number of no-ALTs   .. reference-only sites, ALT is either "." or identical to REF
+#   number of SNPs      .. number of rows with a SNP
+#   number of MNPs      .. number of rows with a MNP, such as CC>TT
+#   number of indels    .. number of rows with an indel
+#   number of others    .. number of rows with other type, for example a symbolic allele or
+#                          a complex substitution, such as ACT>TCGA
+#   number of multiallelic sites     .. number of rows with multiple alternate alleles
+#   number of multiallelic SNP sites .. number of rows with multiple alternate alleles, all SNPs
+# 
+#   Note that rows containing multiple types will be counted multiple times, in each
+#   counter. For example, a row with a SNP and an indel increments both the SNP and
+#   the indel counter.
+# 
+# SN	[2]id	[3]key	[4]value
+SN	0	number of samples:	1
+SN	0	number of records:	294
+SN	0	number of no-ALTs:	0
+SN	0	number of SNPs:	223
+SN	0	number of MNPs:	0
+SN	0	number of indels:	71
+SN	0	number of others:	0
+SN	0	number of multiallelic sites:	0
+SN	0	number of multiallelic SNP sites:	0
+# TSTV, transitions/transversions
+#   - transitions, see https://en.wikipedia.org/wiki/Transition_(genetics)
+#   - transversions, see https://en.wikipedia.org/wiki/Transversion
+# TSTV	[2]id	[3]ts	[4]tv	[5]ts/tv	[6]ts (1st ALT)	[7]tv (1st ALT)	[8]ts/tv (1st ALT)
+TSTV	0	123	100	1.23	123	100	1.23
+# SiS, Singleton stats:
+#   - allele count, i.e. the number of singleton genotypes (AC=1)
+#   - number of transitions, see above
+#   - number of transversions, see above
+#   - repeat-consistent, inconsistent and n/a: experimental and useless stats [DEPRECATED]
+# SiS	[2]id	[3]allele count	[4]number of SNPs	[5]number of transitions	[6]number of transversions	[7]number of indels	[8]repeat-consistent	[9]repeat-inconsistent	[10]not applicable
+SiS	0	1	74	42	32	43	0	0	43
+# AF, Stats by non-reference allele frequency:
+# AF	[2]id	[3]allele frequency	[4]number of SNPs	[5]number of transitions	[6]number of transversions	[7]number of indels	[8]repeat-consistent	[9]repeat-inconsistent	[10]not applicable
+AF	0	0.000000	74	42	32	43	0	0	43
+AF	0	0.990000	149	81	68	28	0	0	28
+# QUAL, Stats by quality
+# QUAL	[2]id	[3]Quality	[4]number of SNPs	[5]number of transitions (1st ALT)	[6]number of transversions (1st ALT)	[7]number of indels
+QUAL	0	44.8	1	1	0	0
+QUAL	0	45.3	0	0	0	1
+QUAL	0	50.6	0	0	0	1
+QUAL	0	57.4	1	1	0	0
+QUAL	0	58.3	0	0	0	1
+QUAL	0	59.7	0	0	0	1
+QUAL	0	61.2	1	0	1	1
+QUAL	0	62.3	0	0	0	1
+QUAL	0	62.7	1	1	0	0
+QUAL	0	64.6	1	0	1	0
+QUAL	0	65.3	0	0	0	1
+QUAL	0	66.3	0	0	0	1
+QUAL	0	66.8	1	1	0	0
+QUAL	0	67.3	0	0	0	1
+QUAL	0	69.8	1	1	0	0
+QUAL	0	72.3	0	0	0	1
+QUAL	0	78.4	0	0	0	1
+QUAL	0	78.9	1	1	0	0
+QUAL	0	80.4	0	0	0	1
+QUAL	0	81.4	0	0	0	1
+QUAL	0	84.0	0	0	0	1
+QUAL	0	86.3	0	0	0	1
+QUAL	0	87.9	1	0	1	0
+QUAL	0	92.3	0	0	0	1
+QUAL	0	93.3	0	0	0	1
+QUAL	0	94.2	1	1	0	0
+QUAL	0	96.5	0	0	0	1
+QUAL	0	97.3	0	0	0	1
+QUAL	0	98.3	0	0	0	3
+QUAL	0	99.4	0	0	0	1
+QUAL	0	100.3	0	0	0	1
+QUAL	0	101.3	0	0	0	1
+QUAL	0	102.4	1	0	1	0
+QUAL	0	103.9	0	0	0	1
+QUAL	0	104.9	1	1	0	0
+QUAL	0	106.9	1	0	1	0
+QUAL	0	108.3	2	0	2	0
+QUAL	0	111.0	1	1	0	0
+QUAL	0	112.3	0	0	0	1
+QUAL	0	115.2	1	1	0	0
+QUAL	0	115.4	1	1	0	0
+QUAL	0	118.4	2	1	1	0
+QUAL	0	119.4	4	3	1	0
+QUAL	0	121.3	1	1	0	0
+QUAL	0	122.2	0	0	0	1
+QUAL	0	125.3	0	0	0	1
+QUAL	0	125.4	0	0	0	1
+QUAL	0	131.3	0	0	0	1
+QUAL	0	133.9	1	1	0	1
+QUAL	0	134.4	1	1	0	0
+QUAL	0	135.4	1	0	1	0
+QUAL	0	136.2	1	1	0	0
+QUAL	0	137.0	2	2	0	0
+QUAL	0	138.4	1	0	1	0
+QUAL	0	139.3	0	0	0	1
+QUAL	0	141.3	0	0	0	1
+QUAL	0	142.4	0	0	0	1
+QUAL	0	142.8	1	0	1	0
+QUAL	0	143.3	1	1	0	0
+QUAL	0	146.0	0	0	0	1
+QUAL	0	146.3	0	0	0	1
+QUAL	0	146.8	1	1	0	0
+QUAL	0	149.4	0	0	0	1
+QUAL	0	150.1	1	0	1	0
+QUAL	0	160.4	1	1	0	0
+QUAL	0	161.4	1	1	0	0
+QUAL	0	164.4	1	1	0	0
+QUAL	0	165.4	0	0	0	1
+QUAL	0	169.6	1	1	0	0
+QUAL	0	173.2	1	1	0	0
+QUAL	0	176.8	0	0	0	1
+QUAL	0	177.3	0	0	0	1
+QUAL	0	179.4	1	1	0	0
+QUAL	0	180.4	3	1	2	0
+QUAL	0	181.4	0	0	0	1
+QUAL	0	185.4	1	1	0	0
+QUAL	0	186.9	1	1	0	0
+QUAL	0	187.2	0	0	0	1
+QUAL	0	187.4	3	2	1	0
+QUAL	0	191.4	1	1	0	0
+QUAL	0	191.7	0	0	0	1
+QUAL	0	196.8	1	0	1	0
+QUAL	0	197.4	0	0	0	1
+QUAL	0	203.4	1	0	1	0
+QUAL	0	207.8	0	0	0	1
+QUAL	0	208.4	2	0	2	0
+QUAL	0	209.4	1	0	1	0
+QUAL	0	211.4	1	1	0	0
+QUAL	0	213.4	1	0	1	0
+QUAL	0	221.4	0	0	0	1
+QUAL	0	221.6	2	1	1	0
+QUAL	0	221.7	1	1	0	0
+QUAL	0	221.9	2	1	1	1
+QUAL	0	222.0	2	0	2	0
+QUAL	0	222.1	2	2	0	0
+QUAL	0	222.2	5	3	2	0
+QUAL	0	222.3	13	6	7	1
+QUAL	0	222.4	10	3	7	0
+QUAL	0	225.4	113	61	52	2
+QUAL	0	228.1	2	2	0	0
+QUAL	0	228.2	3	2	1	2
+QUAL	0	228.3	10	5	5	15
+QUAL	0	228.4	0	0	0	3
+# IDD, InDel distribution:
+# IDD	[2]id	[3]length (deletions negative)	[4]number of sites	[5]number of genotypes	[6]mean VAF
+IDD	0	-7	1	0	.
+IDD	0	-6	1	0	.
+IDD	0	-3	2	0	.
+IDD	0	-2	5	0	.
+IDD	0	-1	21	0	.
+IDD	0	1	35	0	.
+IDD	0	2	5	0	.
+IDD	0	4	1	0	.
+# ST, Substitution types:
+# ST	[2]id	[3]type	[4]count
+ST	0	A>C	8
+ST	0	A>G	34
+ST	0	A>T	11
+ST	0	C>A	10
+ST	0	C>G	18
+ST	0	C>T	27
+ST	0	G>A	38
+ST	0	G>C	14
+ST	0	G>T	11
+ST	0	T>A	14
+ST	0	T>C	24
+ST	0	T>G	14
+# DP, depth:
+#   - set id, see above
+#   - the depth bin, corresponds to the depth (unless --depth was given)
+#   - number of genotypes with this depth (zero unless -s/-S was given)
+#   - fraction of genotypes with this depth (zero unless -s/-S was given)
+#   - number of sites with this depth
+#   - fraction of sites with this depth
+# DP, Depth distribution
+# DP	[2]id	[3]bin	[4]number of genotypes	[5]fraction of genotypes (%)	[6]number of sites	[7]fraction of sites (%)
+DP	0	10	0	0.000000	2	0.680272
+DP	0	11	0	0.000000	3	1.020408
+DP	0	13	0	0.000000	5	1.700680
+DP	0	14	0	0.000000	3	1.020408
+DP	0	15	0	0.000000	4	1.360544
+DP	0	16	0	0.000000	2	0.680272
+DP	0	17	0	0.000000	4	1.360544
+DP	0	18	0	0.000000	6	2.040816
+DP	0	19	0	0.000000	12	4.081633
+DP	0	20	0	0.000000	5	1.700680
+DP	0	21	0	0.000000	3	1.020408
+DP	0	22	0	0.000000	2	0.680272
+DP	0	23	0	0.000000	2	0.680272
+DP	0	24	0	0.000000	2	0.680272
+DP	0	25	0	0.000000	3	1.020408
+DP	0	26	0	0.000000	5	1.700680
+DP	0	27	0	0.000000	2	0.680272
+DP	0	28	0	0.000000	2	0.680272
+DP	0	29	0	0.000000	5	1.700680
+DP	0	30	0	0.000000	3	1.020408
+DP	0	31	0	0.000000	5	1.700680
+DP	0	32	0	0.000000	3	1.020408
+DP	0	33	0	0.000000	4	1.360544
+DP	0	34	0	0.000000	4	1.360544
+DP	0	35	0	0.000000	4	1.360544
+DP	0	36	0	0.000000	1	0.340136
+DP	0	37	0	0.000000	5	1.700680
+DP	0	38	0	0.000000	1	0.340136
+DP	0	39	0	0.000000	2	0.680272
+DP	0	40	0	0.000000	1	0.340136
+DP	0	41	0	0.000000	3	1.020408
+DP	0	42	0	0.000000	4	1.360544
+DP	0	43	0	0.000000	4	1.360544
+DP	0	44	0	0.000000	3	1.020408
+DP	0	45	0	0.000000	4	1.360544
+DP	0	46	0	0.000000	3	1.020408
+DP	0	47	0	0.000000	1	0.340136
+DP	0	48	0	0.000000	1	0.340136
+DP	0	49	0	0.000000	6	2.040816
+DP	0	50	0	0.000000	4	1.360544
+DP	0	51	0	0.000000	2	0.680272
+DP	0	52	0	0.000000	8	2.721088
+DP	0	53	0	0.000000	3	1.020408
+DP	0	54	0	0.000000	2	0.680272
+DP	0	55	0	0.000000	1	0.340136
+DP	0	56	0	0.000000	5	1.700680
+DP	0	57	0	0.000000	2	0.680272
+DP	0	58	0	0.000000	5	1.700680
+DP	0	59	0	0.000000	4	1.360544
+DP	0	60	0	0.000000	4	1.360544
+DP	0	61	0	0.000000	7	2.380952
+DP	0	62	0	0.000000	4	1.360544
+DP	0	63	0	0.000000	6	2.040816
+DP	0	64	0	0.000000	5	1.700680
+DP	0	65	0	0.000000	4	1.360544
+DP	0	66	0	0.000000	9	3.061224
+DP	0	67	0	0.000000	1	0.340136
+DP	0	68	0	0.000000	2	0.680272
+DP	0	69	0	0.000000	1	0.340136
+DP	0	70	0	0.000000	5	1.700680
+DP	0	71	0	0.000000	2	0.680272
+DP	0	72	0	0.000000	6	2.040816
+DP	0	73	0	0.000000	3	1.020408
+DP	0	74	0	0.000000	4	1.360544
+DP	0	75	0	0.000000	1	0.340136
+DP	0	76	0	0.000000	3	1.020408
+DP	0	77	0	0.000000	4	1.360544
+DP	0	78	0	0.000000	4	1.360544
+DP	0	79	0	0.000000	4	1.360544
+DP	0	80	0	0.000000	3	1.020408
+DP	0	81	0	0.000000	6	2.040816
+DP	0	83	0	0.000000	1	0.340136
+DP	0	85	0	0.000000	3	1.020408
+DP	0	86	0	0.000000	1	0.340136
+DP	0	87	0	0.000000	2	0.680272
+DP	0	88	0	0.000000	2	0.680272
+DP	0	89	0	0.000000	2	0.680272
+DP	0	90	0	0.000000	2	0.680272
+DP	0	91	0	0.000000	4	1.360544
+DP	0	92	0	0.000000	4	1.360544
+DP	0	93	0	0.000000	2	0.680272
+DP	0	97	0	0.000000	1	0.340136
+DP	0	98	0	0.000000	1	0.340136
+DP	0	102	0	0.000000	2	0.680272
+DP	0	103	0	0.000000	1	0.340136
+DP	0	104	0	0.000000	1	0.340136
+DP	0	105	0	0.000000	1	0.340136
+DP	0	106	0	0.000000	1	0.340136
+DP	0	108	0	0.000000	1	0.340136
+DP	0	110	0	0.000000	1	0.340136
+DP	0	114	0	0.000000	1	0.340136
+DP	0	117	0	0.000000	1	0.340136
+DP	0	118	0	0.000000	1	0.340136
