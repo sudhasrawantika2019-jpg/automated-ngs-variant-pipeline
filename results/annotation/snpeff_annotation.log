@@ -1,0 +1,110 @@
+00:00:00 SnpEff version SnpEff 5.4c (build 2026-02-23 07:25), by Pablo Cingolani
+00:00:00 Command: 'ann'
+00:00:00 Reading configuration file '/Users/sudhasrawantika/tools/snpEff/snpEff.config'. Genome: 'yeast_R64_RefSeq'
+00:00:00 Looking for config file: '/Users/sudhasrawantika/tools/snpEff/snpEff.config'
+00:00:00 Reading config file: /Users/sudhasrawantika/tools/snpEff/snpEff.config
+00:00:00 Codon table 'Yeast_Mitochondrial' assigned to chromosome 'NC_001224.1'
+00:00:00 done
+00:00:00 Reading database for genome version 'yeast_R64_RefSeq' from file '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/snpEffectPredictor.bin' (this might take a while)
+00:00:00 done
+00:00:00 Loading Motifs and PWMs
+00:00:00 Building interval forest
+00:00:00 done.
+00:00:00 Genome stats :
+#-----------------------------------------------
+# Genome name                : 'Saccharomyces cerevisiae R64 RefSeq'
+# Genome version             : 'yeast_R64_RefSeq'
+# Genome ID                  : 'yeast_R64_RefSeq[0]'
+# Has protein coding info    : true
+# Has Tr. Support Level info : true
+# Genes                      : 6506
+# Protein coding genes       : 6338
+#-----------------------------------------------
+# Transcripts                : 6496
+# Avg. transcripts per gene  : 1.00
+# TSL transcripts            : 0
+#-----------------------------------------------
+# Checked transcripts        : 
+#               AA sequences :   5974 ( 94.26% )
+#              DNA sequences :   5974 ( 91.96% )
+#-----------------------------------------------
+# Protein coding transcripts : 6338
+#              Length errors :    226 ( 3.57% )
+#  STOP codons in CDS errors :    140 ( 2.21% )
+#         START codon errors :    298 ( 4.70% )
+#        STOP codon warnings :    121 ( 1.91% )
+#              UTR sequences :      0 ( 0.00% )
+#               Total Errors :    349 ( 5.51% )
+# WARNING                    : No protein coding transcript has UTR
+#-----------------------------------------------
+# Cds                        : 6386
+# Exons                      : 6852
+# Exons with sequence        : 6852
+# Exons without sequence     : 0
+# Avg. exons per transcript  : 1.05
+# WARNING                    : No mitochondrion chromosome found
+#-----------------------------------------------
+# Number of chromosomes      : 17
+# Chromosomes                : Format 'chromo_name size codon_table'
+#		'NC_001136.10'	1531933	Standard
+#		'NC_001147.6'	1091291	Standard
+#		'NC_001139.9'	1090940	Standard
+#		'NC_001144.5'	1078177	Standard
+#		'NC_001148.4'	948066	Standard
+#		'NC_001145.3'	924431	Standard
+#		'NC_001134.8'	813184	Standard
+#		'NC_001146.8'	784333	Standard
+#		'NC_001142.9'	745751	Standard
+#		'NC_001143.9'	666816	Standard
+#		'NC_001137.3'	576874	Standard
+#		'NC_001140.6'	562643	Standard
+#		'NC_001141.2'	439888	Standard
+#		'NC_001135.5'	316620	Standard
+#		'NC_001138.5'	270161	Standard
+#		'NC_001133.9'	230218	Standard
+#		'NC_001224.1'	85779	Yeast_Mitochondrial
+#-----------------------------------------------
+
+00:00:01 Predicting variants
+00:00:01 Loading sequences from file '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/sequence.bin'
+00:00:01 Building sequence tree for chromosome 'NC_001142.9'
+00:00:01 Building sequence tree for chromosome 'NC_001141.2'
+00:00:01 Building sequence tree for chromosome 'NC_001145.3'
+00:00:01 Building sequence tree for chromosome 'NC_001134.8'
+00:00:01 Building sequence tree for chromosome 'NC_001139.9'
+00:00:01 Building sequence tree for chromosome 'NC_001133.9'
+00:00:01 Building sequence tree for chromosome 'NC_001138.5'
+00:00:01 Building sequence tree for chromosome 'NC_001147.6'
+00:00:01 Building sequence tree for chromosome 'NC_001224.1'
+00:00:01 Building sequence tree for chromosome 'NC_001143.9'
+00:00:01 Building sequence tree for chromosome 'NC_001146.8'
+00:00:01 Building sequence tree for chromosome 'NC_001135.5'
+00:00:01 Building sequence tree for chromosome 'NC_001137.3'
+00:00:01 Building sequence tree for chromosome 'NC_001140.6'
+00:00:01 Building sequence tree for chromosome 'NC_001144.5'
+00:00:01 Building sequence tree for chromosome 'NC_001148.4'
+00:00:01 Creating sequences from exon information 'NC_001133.9'
+00:00:01 Building sequence tree for chromosome 'NC_001133.9'
+00:00:01 Building sequence tree for genome sequences
+00:00:01 Done.
+00:00:01 Done. Loaded 204 sequences.
+00:00:01 Loading sequences for chromosome 'NC_001136.10' from file '/Users/sudhasrawantika/tools/snpEff/data/yeast_R64_RefSeq/sequence.NC_001136.10.bin'
+00:00:01 Building sequence tree for chromosome 'NC_001136.10'
+00:00:01 Done. Loaded 787 sequences.
+
+WARNINGS: Some warning were detected
+Warning type	Number of warnings
+INFO_REALIGN_3_PRIME	1
+WARNING_TRANSCRIPT_INCOMPLETE	17
+WARNING_TRANSCRIPT_INCOMPLETE&INFO_REALIGN_3_PRIME	2
+WARNING_TRANSCRIPT_MULTIPLE_STOP_CODONS	43
+WARNING_TRANSCRIPT_MULTIPLE_STOP_CODONS&INFO_REALIGN_3_PRIME	1
+WARNING_TRANSCRIPT_NO_START_CODON	27
+
+
+00:00:01 Creating summary file: results/annotation/snpeff_summary.html
+00:00:01 Creating genes file: results/annotation/snpeff_summary.genes.txt
+00:00:01 done.
+00:00:01 Logging
+00:00:02 Checking for updates...
+00:00:04 Done.
