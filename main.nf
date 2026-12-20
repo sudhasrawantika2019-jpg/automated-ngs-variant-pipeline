@@ -9,6 +9,8 @@ include { VARIANT_CALLING } from './modules/variant_calling'
 include { VARIANT_FILTERING } from './modules/variant_filtering'
 include { ANNOTATION } from './modules/annotation'
 
+include { PYTHON_ANALYSIS } from './modules/python_analysis'
+
 workflow {
 
     reads_ch = Channel.fromFilePairs(
@@ -49,5 +51,14 @@ workflow {
         Channel.value(file("${params.snpeff_home}/snpEff.jar", checkIfExists: true)),
         Channel.value(file("${params.snpeff_home}/snpEff.config", checkIfExists: true)),
         Channel.value(file("${params.snpeff_home}/data", checkIfExists: true))
+    )
+
+    PYTHON_ANALYSIS(
+        ANNOTATION.out.annotated,
+        REFERENCE_INDEX.out.indexed,
+        Channel.value(
+            file("${projectDir}/scripts/2[6-9]_*.py") +
+            file("${projectDir}/scripts/30_*.py")
+        )
     )
 }
