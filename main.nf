@@ -11,6 +11,9 @@ include { ANNOTATION } from './modules/annotation'
 
 include { PYTHON_ANALYSIS } from './modules/python_analysis'
 
+include { TRIMMED_FASTQC } from './modules/trimmed_fastqc'
+include { MULTIQC } from './modules/multiqc'
+
 workflow {
 
     reads_ch = Channel.fromFilePairs(
@@ -60,5 +63,13 @@ workflow {
             file("${projectDir}/scripts/2[6-9]_*.py") +
             file("${projectDir}/scripts/30_*.py")
         )
+    )
+
+    TRIMMED_FASTQC(TRIMMOMATIC.out.paired)
+
+    MULTIQC(
+        FASTQC.out.zip.collect(),
+        TRIMMED_FASTQC.out.zip.collect(),
+        TRIMMOMATIC.out.summary.collect()
     )
 }
