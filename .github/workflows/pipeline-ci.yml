@@ -1,0 +1,49 @@
+name: NGS Pipeline Validation
+
+on:
+  push:
+    branches:
+      - main
+      - 'feature/**'
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Validate Bash syntax
+        run: |
+          for script in scripts/*.sh; do
+            echo "Checking $script"
+            bash -n "$script" || exit 1
+          done
+
+      - name: Validate Python syntax
+        run: python -m compileall -q scripts tests
+
+      - name: Run pipeline regression tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Verify essential project files
+        run: |
+          test -s README.md
+          test -s main.nf
+          test -s nextflow.config
+          test -s requirements.txt
+          test -s docs/nextflow_reproducibility.md
+          echo "Project file validation passed"
