@@ -7,6 +7,7 @@ include { ALIGNMENT } from './modules/alignment'
 include { MARK_DUPLICATES } from './modules/mark_duplicates'
 include { VARIANT_CALLING } from './modules/variant_calling'
 include { VARIANT_FILTERING } from './modules/variant_filtering'
+include { ANNOTATION } from './modules/annotation'
 
 workflow {
 
@@ -41,5 +42,12 @@ workflow {
     VARIANT_FILTERING(
         VARIANT_CALLING.out.vcf,
         REFERENCE_INDEX.out.indexed
+    )
+
+    ANNOTATION(
+        VARIANT_FILTERING.out.stringent,
+        Channel.value(file("${params.snpeff_home}/snpEff.jar", checkIfExists: true)),
+        Channel.value(file("${params.snpeff_home}/snpEff.config", checkIfExists: true)),
+        Channel.value(file("${params.snpeff_home}/data", checkIfExists: true))
     )
 }

@@ -1,0 +1,4 @@
+Input variants:      294
+Annotated variants:      294
+Variants with ANN field: 294
+Annotation validation: PASSED
