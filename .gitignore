@@ -236,3 +236,4 @@ data/reference/
 # macOS system files
 .DS_Store
 data/trimmed/
+.venv/
