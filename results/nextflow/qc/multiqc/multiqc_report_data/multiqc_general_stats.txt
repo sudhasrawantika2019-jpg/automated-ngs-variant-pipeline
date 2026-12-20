@@ -1,0 +1,6 @@
+Sample	trimmomatic-dropped_pct	fastqc-percent_duplicates	fastqc-percent_gc	fastqc-avg_sequence_length	fastqc-median_sequence_length	fastqc-percent_fails	fastqc-total_sequences
+DRR977229_normalized	0.92						
+DRR977229_normalized_1		23.80488444448629	38.0	150.0	150	9.090909090909092	4.481382
+DRR977229_normalized_2		24.071492556364106	38.0	150.0	150	9.090909090909092	4.481382
+DRR977229_normalized_R1_paired		23.92243222963792	38.0	148.94504992588878	150	9.090909090909092	4.272633
+DRR977229_normalized_R2_paired		24.49090260622806	38.0	148.67665640835523	150	9.090909090909092	4.272633

@@ -1,0 +1,5 @@
+.	Basic Statistics	Per Base Sequence Quality	Per Tile Sequence Quality	Per Sequence Quality Scores	Per Base Sequence Content	Per Sequence GC Content	Per Base N Content	Sequence Length Distribution	Sequence Duplication Levels	Overrepresented Sequences	Adapter Content
+DRR977229_normalized_1	1	1	0.25	1	1	1	1	1	1	1	1
+DRR977229_normalized_2	1	1	0.25	1	1	1	1	1	1	0.5	1
+DRR977229_normalized_R1_paired	1	1	0.25	1	1	1	1	0.5	1	1	1
+DRR977229_normalized_R2_paired	1	1	0.25	1	1	1	1	0.5	1	1	1

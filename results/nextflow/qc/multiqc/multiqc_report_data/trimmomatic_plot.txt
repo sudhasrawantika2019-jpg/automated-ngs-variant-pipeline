@@ -1,0 +1,2 @@
+Sample	Surviving Reads	Forward Only Surviving	Reverse Only Surviving	Dropped
+DRR977229_normalized	4272633.0	119521.0	47938.0	41290.0
