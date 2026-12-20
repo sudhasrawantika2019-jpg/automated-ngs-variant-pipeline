@@ -24,3 +24,8 @@ Active workflow Java runtime:
 openjdk version "25.0.5.1" 2026-11-17
 OpenJDK Runtime Environment Homebrew (build 25.0.5.1)
 OpenJDK 64-Bit Server VM Homebrew (build 25.0.5.1, mixed mode, sharing)
+
+Active workflow Java runtime:
+openjdk version "25.0.5.1" 2026-11-17
+OpenJDK Runtime Environment Homebrew (build 25.0.5.1)
+OpenJDK 64-Bit Server VM Homebrew (build 25.0.5.1, mixed mode, sharing)
