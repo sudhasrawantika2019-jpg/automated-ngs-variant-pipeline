@@ -4,6 +4,7 @@ include { FASTQC } from './modules/fastqc'
 include { TRIMMOMATIC } from './modules/trimmomatic'
 include { REFERENCE_INDEX } from './modules/reference_index'
 include { ALIGNMENT } from './modules/alignment'
+include { MARK_DUPLICATES } from './modules/mark_duplicates'
 
 workflow {
 
@@ -27,4 +28,6 @@ workflow {
         TRIMMOMATIC.out.paired,
         REFERENCE_INDEX.out.indexed
     )
+
+    MARK_DUPLICATES(ALIGNMENT.out.bam)
 }
