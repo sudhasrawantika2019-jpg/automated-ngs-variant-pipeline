@@ -5,6 +5,8 @@ include { TRIMMOMATIC } from './modules/trimmomatic'
 include { REFERENCE_INDEX } from './modules/reference_index'
 include { ALIGNMENT } from './modules/alignment'
 include { MARK_DUPLICATES } from './modules/mark_duplicates'
+include { VARIANT_CALLING } from './modules/variant_calling'
+include { VARIANT_FILTERING } from './modules/variant_filtering'
 
 workflow {
 
@@ -30,4 +32,14 @@ workflow {
     )
 
     MARK_DUPLICATES(ALIGNMENT.out.bam)
+
+    VARIANT_CALLING(
+        MARK_DUPLICATES.out.bam,
+        REFERENCE_INDEX.out.indexed
+    )
+
+    VARIANT_FILTERING(
+        VARIANT_CALLING.out.vcf,
+        REFERENCE_INDEX.out.indexed
+    )
 }

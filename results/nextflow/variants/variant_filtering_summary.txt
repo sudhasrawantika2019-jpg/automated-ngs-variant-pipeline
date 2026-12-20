@@ -1,0 +1,12 @@
+Raw variants:
+    1288
+Normalized variants:
+    1323
+Basic filtered variants:
+     853
+Stringent filtered variants:
+     294
+Stringent SNPs:
+     223
+Stringent INDELs:
+      71
