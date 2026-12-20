@@ -60,8 +60,8 @@ workflow {
         ANNOTATION.out.annotated,
         REFERENCE_INDEX.out.indexed,
         Channel.value(
-            file("${projectDir}/scripts/2[6-9]_*.py") +
-            file("${projectDir}/scripts/30_*.py")
+            files("${projectDir}/scripts/2[6-9]_*.py") +
+            files("${projectDir}/scripts/30_*.py")
         )
     )
 
